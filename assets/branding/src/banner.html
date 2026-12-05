@@ -1,11 +1,14 @@
-<!doctype html><html><head><meta charset="utf-8"><style>
-html,body{margin:0;width:1600px;height:500px;overflow:hidden;font-family:"Inter","Helvetica Neue",Arial,sans-serif}
-body{background:radial-gradient(120% 140% at 85% 20%,#22d3ee 0%,#3b82f6 35%,#4c1d95 75%,#140b2e 100%)}
-img{position:absolute;left:90px;top:110px;width:280px;height:280px}
-h1{position:absolute;left:400px;top:120px;margin:0;color:#fff;font-size:120px;font-weight:800;letter-spacing:-4px}
-p{position:absolute;left:406px;top:285px;margin:0;color:rgba(255,255,255,.88);font-size:36px;font-weight:500;letter-spacing:-.5px}
-.ph{position:absolute;top:60px;width:200px;height:380px;border-radius:40px;border:6px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08)}
-</style></head><body>
-<div class="ph" style="left:1270px;transform:rotate(-8deg)"></div>
-<div class="ph" style="left:1390px;top:90px;transform:rotate(6deg);background:rgba(255,255,255,.16)"></div>
-<img src="../logo.png"><h1>Automotion</h1><p>Ton vrai produit, animé en vidéo verticale.</p></body></html>
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet"><style>
+/* Bannière Automotion, thème Ribbon (dawn). Rendu : chrome-headless-shell --screenshot --window-size=1600,500 */
+:root{--band:oklch(26% 0.045 195);--band-3:oklch(17% 0.03 205);--band-2:oklch(21% 0.04 200);--ink:oklch(94% 0.012 85);--muted:oklch(80% 0.025 190);--land:oklch(15% 0.025 205);--light:oklch(92% 0.04 85 / 0.55)}
+html,body{margin:0;width:1600px;height:500px;overflow:hidden}
+body{background:linear-gradient(var(--band-3),var(--band) 55%,var(--band-2));font-family:"Instrument Sans",sans-serif;color:var(--ink)}
+img{position:absolute;left:110px;top:120px;width:240px;height:240px}
+h1{position:absolute;left:400px;top:138px;margin:0;font-size:120px;font-weight:500;letter-spacing:-0.035em;line-height:1}
+p{position:absolute;left:404px;top:290px;margin:0;font-size:38px;font-weight:400;letter-spacing:-0.01em;color:var(--muted)}
+.land{position:absolute;left:0;right:0;bottom:0;height:22px;background:var(--land)}
+</style></head><body><img src="../logo.png" alt=""><h1>Automotion</h1><p>Ta vraie interface, animée en vertical.</p><div class="land"></div>
+<script>/* une rangée de fenêtres allumées sur l'horizon, tirée une fois */
+let s=11;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let x=10;x<1600;x+=8+r()*40){if(r()<.55){const d=document.createElement('i');d.style.cssText=`position:absolute;left:${x}px;bottom:${24+(r()*3|0)*3}px;width:2px;height:2px;background:var(--light)`;document.body.appendChild(d)}}</script>
+</body></html>

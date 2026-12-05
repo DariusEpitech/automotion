@@ -4,100 +4,254 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Automotion</title>
-<meta name="description" content="Automotion, projet de fin d'études Epitech : des vidéos verticales où la vraie interface d'un produit s'anime.">
+<meta name="description" content="Des vidéos verticales où ta vraie interface s’anime. Projet de fin d’études Epitech MSc, phase d’idéation.">
 <link rel="icon" href="assets/branding/logo.png">
-<style>
-:root{--bg:#0d0a1f;--ink:#f4f3ff;--mute:#b7b3d9;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--a:#6d5cff;--b:#3b82f6;--c:#22d3ee}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter","Helvetica Neue",Arial,sans-serif}
-a{color:var(--c)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header{background:radial-gradient(120% 120% at 80% 0%,#22d3ee55 0%,#3b82f655 30%,transparent 70%)}
-.hero{display:flex;gap:40px;align-items:center;padding-top:72px;padding-bottom:56px;flex-wrap:wrap}
-.hero img{width:120px;height:120px}
-h1{font-size:clamp(40px,7vw,72px);line-height:1;margin:0 0 12px;letter-spacing:-2px}
-.lead{font-size:clamp(18px,2.4vw,24px);color:var(--mute);margin:0;max-width:640px}
-section{padding:48px 0;border-top:1px solid var(--line)}
-h2{font-size:28px;margin:0 0 20px;letter-spacing:-.5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{margin:0 0 8px;font-size:18px}
-.card p{margin:0;color:var(--mute)}
-.big{font-size:40px;font-weight:800;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--mute);font-weight:600}
-.scroll{overflow-x:auto}
-video{width:100%;max-width:360px;border-radius:20px;border:1px solid var(--line);display:block}
-.tag{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid var(--line);margin:0 6px 6px 0;font-size:14px;color:var(--mute)}
-footer{padding:40px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<header><div class="wrap hero">
-  <img src="assets/branding/logo.png" alt="Logo Automotion">
-  <div>
-    <h1>Automotion</h1>
-    <p class="lead">Des vidéos verticales où ta vraie interface s'anime, pour les petites équipes qui doivent publier chaque semaine sans monteur.</p>
-  </div>
-</div></header>
 
-<main class="wrap">
-<section>
-  <h2>Le problème</h2>
-  <div class="grid">
-    <div class="card"><h3>Une vidéo par semaine</h3><p>TikTok, Reels et Shorts demandent des vidéos verticales régulièrement. Dans une petite équipe, personne n'a le temps de monter, et il n'y a pas de monteur.</p></div>
-    <div class="card"><h3>Le produit ne se voit pas</h3><p>Avec un modèle Canva ou CapCut, ta vidéo ressemble à celle des autres et ton interface n'est qu'une capture fixe, trop petite pour être lue sur un téléphone.</p></div>
-    <div class="card"><h3>L'IA déforme tes écrans</h3><p>Les générateurs de vidéo IA inventent des images. Tes textes et ton interface sortent déformés et on ne reconnaît plus ton produit.</p></div>
+<div class="night">
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav class="mast" aria-label="Navigation principale"><div class="container">
+  <div class="side">
+    <a class="opt" href="#probleme">Problème</a>
+    <a class="opt" href="#idee">L’idée</a>
+  </div>
+  <a class="brand" href="#top" aria-label="Automotion, haut de page"><img src="assets/branding/logo.png" alt="" width="36" height="36">Automotion</a>
+  <div class="side">
+    <a class="opt" href="#equipe">Équipe</a>
+    <a href="https://github.com/DariusEpitech/automotion">Dossier</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div>
+      <h1>Ta vraie interface, animée en vertical.</h1>
+      <p class="lead">Tu donnes une capture et une phrase, Automotion en fait la vidéo.</p>
+      <div class="ctas">
+        <a class="btn btn--primary" href="#equipe">Rejoindre le projet</a>
+        <a class="btn" href="https://github.com/DariusEpitech/automotion">Lire le dossier</a>
+      </div>
+      <p class="meta">Projet de fin d’études Epitech MSc, phase d’idéation.</p>
+    </div>
+
+    <figure class="instrument" data-loop>
+      <div class="bed" data-slot="hero" data-kind="product" data-alt="Une vidéo verticale rendue par Automotion : la capture d’une app qui devient un écran 9:16 animé">
+        <div class="stage" id="stage" role="img" aria-label="Animation : une capture d’écran d’application devient un écran de téléphone vertical, un curseur appuie sur « Envoyer la facture » et une notification confirme l’envoi.">
+          <div class="cardwrap"><div class="morph" id="card">
+            <div class="raw" id="raw">
+              <div class="side"></div>
+              <div class="main">
+                <div class="row"><span>Atelier Moreau</span><span>320 €</span></div>
+                <div class="row"><span>Studio Lune</span><span>1 180 €</span></div>
+                <div class="row"><span>Café des Arts</span><span>95 €</span></div>
+                <div class="row"><span>Maison Vert</span><span>410 €</span></div>
+              </div>
+            </div>
+            <div class="app" id="app">
+              <p class="app-month">Mars</p>
+              <p class="app-title">Factures</p>
+              <div class="row" id="r1"><span class="av av-1"></span>Atelier Moreau<span class="chip" id="chip">Payée</span><b id="amt">320 €</b></div>
+              <div class="row"><span class="av av-2"></span>Studio Lune<b>1 180 €</b></div>
+              <div class="row"><span class="av av-3"></span>Café des Arts<b>95 €</b></div>
+              <div class="total"><span>Total de mars</span><b>1 595 €</b></div>
+              <div class="sendbtn" id="btn"><span id="btnTxt">Envoyer la facture</span></div>
+            </div>
+          </div></div>
+          <div class="tag abs" id="tag1">capture.png</div>
+          <div class="abs notif" id="notif"><img src="assets/branding/logo.png" alt="" width="28" height="28"><p><strong>Facture envoyée</strong>Atelier Moreau l’a reçue.</p></div>
+          <svg class="abs cursor" id="cur" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1.5v18.2l5-4.6 3.2 7.2 3.3-1.5-3.2-7h6.7z" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <figcaption class="deck">
+        <ol class="steps" aria-hidden="true"><li id="s0">Capture</li><li id="s1">Écran 9:16</li><li id="s2" class="on">Animation</li></ol>
+        <button class="btn pause" type="button" data-loop-toggle>Pause</button>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+</div>
+
+<main id="main">
+<section id="probleme" class="sec">
+  <div class="container bento">
+    <h2 class="bento-head">Une vidéo par semaine, et personne pour la monter.</h2>
+    <div class="panel w-5">
+      <h3>Ça prend tes soirées</h3>
+      <p>TikTok, Reels et Shorts veulent du rythme. Dans une petite équipe, le montage passe après tout le reste.</p>
+    </div>
+    <div class="panel w-5">
+      <h3>Ton produit disparaît</h3>
+      <p>Avec un modèle, ta vidéo ressemble à celle des autres. Ton interface reste une capture fixe, illisible sur un téléphone.</p>
+    </div>
+    <div class="panel w-7">
+      <h3>L’IA invente tes écrans</h3>
+      <p>Les générateurs de vidéo déforment tes textes et tes boutons. Tes clients ne reconnaissent plus ton app.</p>
+    </div>
   </div>
 </section>
 
-<section>
-  <h2>Ce qu'on a trouvé</h2>
-  <p style="color:var(--mute)">Pour l'instant, ces chiffres viennent de témoignages publics de fondateurs. On les complète avec nos propres entretiens.</p>
-  <div class="grid">
-    <div class="card"><div class="big">1 à 2 j</div><p>par semaine passés sur les vidéos au début, et encore 3 à 5 h une fois rodé</p></div>
-    <div class="card"><div class="big">1 à 5 k$</div><p>le prix d'une vidéo produit en agence</p></div>
-    <div class="card"><div class="big">« générique »</div><p>ce que les fondateurs reprochent aux vidéos faites par IA</p></div>
+<section class="sec sec--rule">
+  <div class="container">
+    <div class="split-head">
+      <h2>Le temps et le prix bloquent, la qualité aussi.</h2>
+      <p class="note">Ces chiffres viennent de 8 témoignages publics de fondateurs. Je porte ce projet seul, en transition vers une autre équipe : en accord avec mon référent, je n’ai pas fait d’entretien.</p>
+    </div>
+    <dl class="figs">
+      <div><dt>3 à 5 h</dt><dd>par semaine sur les vidéos, même une fois rodé</dd></div>
+      <div><dt>1 à 5 k$</dt><dd>pour une vidéo produit faite par une agence</dd></div>
+      <div><dt>« générique »</dt><dd>le reproche fait aux vidéos générées par IA</dd></div>
+    </dl>
   </div>
 </section>
 
-<section>
-  <h2>L'idée</h2>
-  <div class="grid">
-    <div class="card"><h3>Tu donnes ce que tu as</h3><p>L'adresse de ton site, des captures de ton app, ou même un croquis.</p></div>
-    <div class="card"><h3>Tu dis quoi montrer</h3><p>Une phrase suffit, par exemple « montre que l'envoi se fait en un clic ».</p></div>
-    <div class="card"><h3>Tu récupères la vidéo</h3><p>15 à 30 s en vertical, où ton interface bouge pour de vrai. Si un détail ne va pas, tu écris ce que tu veux changer.</p></div>
+<section id="idee" class="sec sec--well">
+  <div class="container rows-wrap">
+    <h2>Trois étapes, de la capture à la vidéo.</h2>
+    <ol class="rows">
+      <li><h3>Tu donnes ce que tu as</h3><p>L’adresse de ton site, des captures de ton app, ou un croquis.</p></li>
+      <li><h3>Tu dis quoi montrer</h3><div><p class="field" aria-label="Exemple de phrase">Montre que l’envoi se fait en un clic</p><p>Une phrase suffit. Tu corriges ensuite en écrivant ce que tu veux changer.</p></div></li>
+      <li><h3>Tu publies</h3><p>Une vidéo 9:16 de 15 à 30 s où ton interface bouge pour de vrai, aux couleurs de ta marque.</p></li>
+    </ol>
   </div>
 </section>
 
 <!-- Teaser : décommenter quand assets/teaser.mp4 est ajouté
-<section>
-  <h2>Teaser</h2>
-  <video src="assets/teaser.mp4" controls playsinline preload="metadata" poster="assets/branding/banner.png"></video>
-</section>
+<section id="teaser" class="sec"><div class="container"><h2>Le projet en deux minutes.</h2>
+<video class="teaser" src="assets/teaser.mp4" controls playsinline preload="metadata"></video></div></section>
 -->
 
-<section>
-  <h2>Ce qui existe déjà</h2>
-  <div class="scroll"><table>
-    <tr><th>Solution</th><th>Ce qui coince</th></tr>
-    <tr><td>Modèles Canva, CapCut</td><td>Toutes les vidéos se ressemblent, le produit reste figé</td></tr>
-    <tr><td>Freelance en motion design</td><td>Trop cher pour une vidéo par semaine</td></tr>
-    <tr><td>Vidéo générée par IA</td><td>Écrans et textes déformés</td></tr>
-    <tr><td>Outils de capture d'écran</td><td>Surtout en horizontal, peu de mise en scène</td></tr>
-  </table></div>
+<section class="sec">
+  <div class="container">
+    <h2>Les options actuelles, critère par critère.</h2>
+    <div class="cmp"><table>
+      <thead><tr><th scope="col">Solution</th><th scope="col">Fidèle au produit</th><th scope="col">Animation soignée</th><th scope="col">Chaque semaine</th></tr></thead>
+      <tbody id="cmp">
+        <tr><th scope="row">Modèles en ligne</th><td><span class="n" aria-label="non"></span></td><td><span class="n" aria-label="non"></span></td><td><span class="y" aria-label="oui"></span></td></tr>
+        <tr><th scope="row">Freelance motion</th><td><span class="y" aria-label="oui"></span></td><td><span class="y" aria-label="oui"></span></td><td><span class="n" aria-label="non"></span></td></tr>
+        <tr><th scope="row">Vidéo générée par IA</th><td><span class="n" aria-label="non"></span></td><td><span class="y" aria-label="oui"></span></td><td><span class="y" aria-label="oui"></span></td></tr>
+        <tr><th scope="row">Capture d’écran animée</th><td><span class="y" aria-label="oui"></span></td><td><span class="n" aria-label="non"></span></td><td><span class="y" aria-label="oui"></span></td></tr>
+        <tr class="us"><th scope="row">Automotion</th><td><span class="y" aria-label="oui"></span></td><td><span class="y" aria-label="oui"></span></td><td><span class="y" aria-label="oui"></span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="cmp-cap">Ma lecture, tirée du dossier. De jeunes outils partent aussi du vrai produit : je dois me démarquer par la qualité de l’animation. La ligne Automotion reste une hypothèse à prouver en phase 2.</p>
+  </div>
 </section>
 
-<section>
-  <h2>On cherche des coéquipiers pour la phase 2</h2>
-  <p>
-    <span class="tag">Product / UX</span><span class="tag">Front, animation</span><span class="tag">Back</span><span class="tag">IA</span><span class="tag">DevOps, rendu vidéo</span>
-  </p>
-  <p style="color:var(--mute)">Si l'animation, les LLM ou la vidéo t'intéressent, les fiches de poste sont dans le dépôt. Chacune dit ce qu'il faut savoir avant et ce que tu apprendras en route.</p>
+<section id="equipe" class="sec sec--rule">
+  <div class="container bento">
+    <div class="bento-intro">
+      <h2>Cinq rôles à pourvoir pour la phase 2.</h2>
+      <p class="lead">Chaque fiche dit ce qu’il faut savoir en arrivant et ce que tu apprendras en route.</p>
+    </div>
+    <a class="role" href="https://github.com/DariusEpitech/automotion/blob/main/docs/recruitment/job-descriptions/01-product-ux.md"><strong>Product / UX</strong><span>Parcours, priorités, retours des utilisateurs</span><em>Voir la fiche</em></a>
+    <a class="role" href="https://github.com/DariusEpitech/automotion/blob/main/docs/recruitment/job-descriptions/02-motion-front.md"><strong>Front et animation</strong><span>Interfaces qui bougent en 9:16</span><em>Voir la fiche</em></a>
+    <a class="role" href="https://github.com/DariusEpitech/automotion/blob/main/docs/recruitment/job-descriptions/03-backend-pipeline.md"><strong>Back</strong><span>Import, rendu, export, comptes</span><em>Voir la fiche</em></a>
+    <a class="role" href="https://github.com/DariusEpitech/automotion/blob/main/docs/recruitment/job-descriptions/04-ai-engineer.md"><strong>IA</strong><span>De la phrase au plan de la vidéo</span><em>Voir la fiche</em></a>
+    <a class="role" href="https://github.com/DariusEpitech/automotion/blob/main/docs/recruitment/job-descriptions/05-devops-render.md"><strong>DevOps</strong><span>Rendus vidéo à coût maîtrisé</span><em>Voir la fiche</em></a>
+  </div>
 </section>
 </main>
 
-<footer><div class="wrap">Projet de fin d'études Epitech MSc, phase d'idéation. Aucune des personnes dont on parle ici n'est identifiable.</div></footer>
+<div class="night night--end">
+<section class="close">
+  <div class="container">
+    <div>
+      <h2>Tout le dossier est en ligne.</h2>
+      <p class="lead">Cadrage, faisabilité technique, juridique et économique, notes de terrain et pitch.</p>
+    </div>
+    <div class="ctas">
+      <a class="btn" href="https://github.com/DariusEpitech/automotion">Ouvrir le dépôt</a>
+      <a class="btn" href="presentations/pitch-t7.pdf">Voir le pitch (PDF)</a>
+    </div>
+  </div>
+</section>
+<footer class="foot"><div class="container">
+  <p class="foot-mark">Automotion</p>
+  <p>Projet de fin d’études Epitech MSc</p>
+  <p>Aucune personne citée n’est identifiable.</p>
+</div></footer>
+</div>
+
+
+<script>
+{
+const Y='<span class="y" aria-label="oui"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>',
+      N='<span class="n" aria-label="non"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"/></svg></span>';
+const rows=[["Modèles en ligne",0,0,1],["Freelance motion",1,1,0],["Vidéo générée par IA",0,1,1],["Capture d’écran animée",1,0,1],["Automotion",1,1,1]];
+document.getElementById("cmp").innerHTML=rows.map(([n,...v],i)=>`<tr${i===rows.length-1?' class="us"':''}><th scope="row">${n}</th>${v.map(x=>`<td>${x?Y:N}</td>`).join("")}</tr>`).join("");
+
+// La nuit du hero : dessinée une fois, sans boucle.
+const sky=document.getElementById("sky");
+const drawSky=()=>{const r=sky.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1),c=sky.getContext("2d"),cs=getComputedStyle(document.documentElement);
+  sky.width=r.width*d;sky.height=r.height*d;c.scale(d,d);const W=r.width,H=r.height;let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+  c.strokeStyle=cs.getPropertyValue("--night-line");c.lineWidth=1;
+  for(let i=0;i<7;i++){const y=H*(.18+i*.09);c.beginPath();c.moveTo(0,y);c.bezierCurveTo(W*.3,y-30+rnd()*60,W*.6,y-30+rnd()*60,W,y-10+rnd()*20);c.stroke()}
+  const hy=H-18;c.fillStyle=cs.getPropertyValue("--night-line");c.fillRect(0,hy,W,1);
+  c.fillStyle=cs.getPropertyValue("--night-light");for(let x=8;x<W;x+=6+rnd()*38){if(rnd()<.55)c.fillRect(x,hy-2-(rnd()*3|0)*3,2,2)}};
+drawSky();new ResizeObserver(drawSky).observe(sky);
+
+// Hero : une fonction render(t), images clés et courbes de Bézier maison, sans bibliothèque.
+const B=(x1,y1,x2,y2)=>t=>{let a=0,b=1,x=t;for(let i=0;i<24;i++){x=(a+b)/2;const u=1-x;(3*u*u*x*x1+3*u*x*x*x2+x*x*x)<t?a=x:b=x}const u=1-x;return 3*u*u*x*y1+3*u*x*x*y2+x*x*x};
+const E={expo:B(.16,1,.3,1),quint:B(.22,1,.36,1),io:B(.65,0,.35,1),back:B(.34,1.56,.64,1)};
+const kf=(t,k)=>{if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++){const[t1,v1,e]=k[i],[t0,v0]=k[i-1];if(t<=t1)return v0+(v1-v0)*E[e||"expo"]((t-t0)/(t1-t0))}return k[k.length-1][1]};
+const bump=(t,a,b,h)=>t<a||t>b?0:Math.sin(Math.PI*(t-a)/(b-a))*h; // flou maximal au milieu du geste, nul au repos
+const $=id=>document.getElementById(id);
+const stage=$("stage"),bed=stage.parentElement,card=$("card"),raw=$("raw"),app=$("app"),btn=$("btn"),btnTxt=$("btnTxt"),notif=$("notif"),cur=$("cur"),tag1=$("tag1"),chip=$("chip"),steps=[$("s0"),$("s1"),$("s2")];
+const fit=()=>{stage.style.transform=`scale(${bed.clientWidth/400})`};
+new ResizeObserver(fit).observe(bed);
+const blur=v=>v>.05?`blur(${v.toFixed(2)}px)`:"";
+const set=(el,x,y,o,b,s=1)=>{el.style.transform=`translate(${x}px,${y}px) scale(${s})`;el.style.opacity=o;el.style.filter=blur(b)};
+const L=8200;
+function render(t){
+  // la capture large devient l'écran 9:16 (un seul élément, découpé par clip-path, jamais redimensionné)
+  const m=kf(t,[[1000,0],[1650,1,"expo"],[7300,1],[7900,0,"quint"]]);
+  const iy=105*(1-m),ix=47*m;
+  card.style.clipPath=`inset(${iy}px ${ix}px round ${8+28*m}px)`;
+  const cin=kf(t,[[0,0],[400,1,"quint"]]);
+  card.style.opacity=cin;card.style.filter=blur(bump(t,1000,1500,4)+bump(t,7300,7900,3)+(1-cin)*6);
+  raw.style.opacity=kf(t,[[1000,1],[1250,0,"quint"],[7550,0],[7900,1,"quint"]]);
+  app.style.opacity=kf(t,[[1350,0],[1650,1,"quint"],[7300,1],[7550,0,"quint"]]);
+  set(tag1,28,120,kf(t,[[250,0],[500,1],[950,1],[1150,0]]),0);
+  // le curseur entre, glisse vers le bouton, appuie puis repart
+  const cx=kf(t,[[1900,330],[2650,200,"expo"],[3900,200],[4600,320,"quint"]]),cy=kf(t,[[1900,490],[2650,457,"expo"],[3900,457],[4600,495,"quint"]]);
+  set(cur,cx,cy,kf(t,[[1850,0],[2050,1],[4300,1],[4600,0]]),bump(t,1900,2400,1.6)+bump(t,3900,4400,1.2));
+  // appui puis ressort, le bouton passe à l'accent
+  btn.style.transform=`scale(${kf(t,[[2700,1],[2800,.94,"quint"],[3100,1,"back"]])})`;
+  const done=t>2850&&t<7550;
+  btn.classList.toggle("is-done",done);
+  btnTxt.textContent=done?"Envoyée":"Envoyer la facture";
+  btnTxt.style.filter=blur(bump(t,2850,3000,3));
+  // la notification descend du haut et entre floue
+  set(notif,90,kf(t,[[3000,-90],[3500,26,"quint"],[6600,26],[7000,-90,"io"]]),kf(t,[[3000,0],[3250,1],[6700,1],[7000,0]]),kf(t,[[3000,8],[3250,0,"quint"]])+bump(t,6600,7000,4));
+  // pastille « Payée » avec un rebond
+  const cp=kf(t,[[3450,0],[3800,1,"back"],[7300,1],[7500,0]]);
+  const paid=t>3450&&t<7500;chip.style.display=paid?"inline-block":"none";$("amt").style.display=paid?"none":"";chip.style.transform=`scale(${cp})`;chip.style.opacity=Math.min(1,cp);
+  const st=t<1000?0:t<1900?1:2;steps.forEach((s,i)=>s.classList.toggle("on",i===st));
+}
+const q=new URLSearchParams(location.search).get("t"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+fit();
+const loopEl=document.querySelector("[data-loop]"),toggle=loopEl.querySelector("[data-loop-toggle]");
+if(q!==null||still){render(q!==null?+q:2780);toggle.hidden=true}
+else{
+  // la boucle avance seulement visible, sans survol ni focus, et sans pause demandée
+  const s={seen:false,hover:false,focus:false,held:false};let t=0,last=0,raf=0;
+  const tick=n=>{if(last)t=(t+n-last)%L;last=n;render(t);raf=requestAnimationFrame(tick)};
+  const sync=()=>{const run=s.seen&&!s.hover&&!s.focus&&!s.held;toggle.textContent=s.held?"Lecture":"Pause";
+    if(run&&!raf){last=0;raf=requestAnimationFrame(tick)}else if(!run&&raf){cancelAnimationFrame(raf);raf=0}};
+  toggle.addEventListener("click",()=>{s.held=!s.held;sync()});
+  [["pointerenter","hover",true],["pointerleave","hover",false],["focusin","focus",true],["focusout","focus",false]].forEach(([e,k,v])=>loopEl.addEventListener(e,ev=>{if(ev.target===toggle&&k==="focus")return;s[k]=v;sync()}));
+  new IntersectionObserver(([e])=>{s.seen=e.isIntersecting;sync()}).observe(loopEl);
+  render(0);
+}
+}
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>
