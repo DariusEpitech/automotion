@@ -4,37 +4,41 @@
 <meta charset="utf-8">
 <title>Automotion, pitch T7</title>
 <style>
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Figtree:wght@400;500;600&display=swap");
 @page{size:1920px 1080px;margin:0}
-:root{--bg:#0d0a1f;--ink:#f4f3ff;--mute:#b7b3d9;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--a:#6d5cff;--c:#22d3ee;--warn:#fbbf24}
+:root{--bg:oklch(98.2% 0.008 82);--bg2:oklch(95.8% 0.011 82);--ink:oklch(18% 0.006 80);--mute:oklch(42% 0.012 80);--card:oklch(95.8% 0.011 82);--line:oklch(88% 0.012 82);--a:oklch(44% 0.075 190);--c:oklch(44% 0.075 190);--night:oklch(24% 0.035 200);--night-ink:oklch(96% 0.01 85);--warn:oklch(60% 0.13 70)}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter","Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-section{width:1920px;height:1080px;padding:110px 140px;position:relative;overflow:hidden;page-break-after:always;break-after:page;
-  background:radial-gradient(90% 90% at 100% 0%,#22d3ee22 0%,#3b82f622 30%,transparent 65%),var(--bg)}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1920px;height:1080px;padding:110px 140px;position:relative;overflow:hidden;page-break-after:always;break-after:page;background:var(--bg)}
+section:first-child,section:last-child{background:var(--night);color:var(--night-ink)}
+section:first-child p,section:last-child p{color:oklch(82% 0.02 190)!important}
+section:first-child h1,section:last-child h2{color:var(--night-ink)}
 section:last-child{page-break-after:auto;break-after:auto}
-.k{font-size:26px;letter-spacing:4px;text-transform:uppercase;color:var(--c);margin:0 0 24px;font-weight:600}
-h1{font-size:120px;line-height:1;margin:0 0 30px;letter-spacing:-4px}
-h2{font-size:72px;line-height:1.08;margin:0 0 56px;letter-spacing:-2px;max-width:1500px}
+.k{font-size:28px;color:var(--a);margin:0 0 24px;font-weight:500}
+h1,h2,h3{font-family:"Instrument Sans",system-ui,sans-serif;font-weight:400}
+h1{font-size:128px;line-height:1;margin:0 0 30px;letter-spacing:-3px}
+h2{font-size:72px;line-height:1.08;margin:0 0 56px;letter-spacing:-1.5px;max-width:1500px}
 p,li{font-size:36px;line-height:1.45;color:var(--mute)}
 ul{margin:0;padding-left:40px}
 li{margin-bottom:18px}
-b{color:var(--ink)}
+b{color:var(--ink);font-weight:600}
 .grid{display:grid;gap:32px}
 .g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:40px}
 .card h3{font-size:38px;margin:0 0 16px;color:var(--ink)}
 .card p{font-size:30px;margin:0}
-.big{font-size:96px;font-weight:800;line-height:1;color:var(--c);margin-bottom:16px}
+.big{font-family:"Instrument Sans",system-ui,sans-serif;font-size:96px;font-weight:400;line-height:1;color:var(--a);margin-bottom:16px}
 .todo{border:3px dashed var(--warn);color:var(--warn);border-radius:28px;padding:36px;font-size:30px}
 .todo b{color:var(--warn)}
-.src{position:absolute;left:140px;bottom:56px;font-size:20px;color:#8f8ab8}
-.num{position:absolute;right:140px;bottom:56px;font-size:22px;color:#8f8ab8}
+.src{position:absolute;left:140px;bottom:56px;font-size:20px;color:var(--mute)}
+.num{position:absolute;right:140px;bottom:56px;font-size:22px;color:var(--mute)}
 table{width:100%;border-collapse:collapse}
 th,td{text-align:left;padding:20px 18px;border-bottom:1px solid var(--line);font-size:30px;vertical-align:top}
-th{color:var(--c);font-weight:600;font-size:26px;text-transform:uppercase;letter-spacing:2px}
+th{color:var(--mute);font-weight:500;font-size:26px}
 td:first-child{color:var(--ink);font-weight:600}
 .flow{display:flex;align-items:center;gap:28px}
 .arrow{font-size:64px;color:var(--c)}
-.frame{border:3px solid rgba(255,255,255,.55);border-radius:36px;width:220px;height:390px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;color:var(--mute);padding:20px}
+.frame{border:3px solid var(--ink);border-radius:36px;width:220px;height:390px;background:var(--bg2);display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;color:var(--mute);padding:20px}
 .tag{display:inline-block;font-size:22px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin-top:14px}
 </style>
 </head>
@@ -175,7 +179,7 @@ td:first-child{color:var(--ink);font-weight:600}
   <div class="grid g3">
     <div class="card"><div class="big" style="font-size:72px">2 à 3 €</div><p>de coût variable par vidéo : environ 0,8 $ de LLM par essai, 3 essais, et 0,1 € de rendu</p></div>
     <div class="card"><div class="big" style="font-size:72px">29 à 49 €</div><p>par mois pour environ 8 vidéos, prix à tester en entretien</p></div>
-    <div class="card"><div class="big">50 %</div><p>de marge brute ou plus, si chaque vidéo passe en 3 essais au plus</p></div>
+    <div class="card"><div class="big">25 à 55 %</div><p>de marge brute à 29 ou 49 € par mois, si chaque vidéo passe en 3 essais</p></div>
   </div>
   <p style="margin-top:44px">Hors infrastructure : équipe, support, acquisition, juridique, licences, audit TikTok.</p>
   <span class="src">Hypothèses : 200 k tokens en entrée et 40 k en sortie par essai, à 2 $ / 10 $ par million (tarifs publics, 04/12/2026) ; vCPU à 0,024 €/h (hetzner.com)</span>
@@ -185,11 +189,11 @@ td:first-child{color:var(--ink);font-weight:600}
 <!-- 12. Hypothèse risquée -->
 <section>
   <p class="k">L'hypothèse la plus risquée</p>
-  <h2>«&nbsp;L'utilisateur trouve la vidéo publiable en 3&nbsp;essais au&nbsp;maximum.&nbsp;»</h2>
+  <h2>«&nbsp;Une petite équipe paie pour recevoir des vidéos fidèles à son&nbsp;produit.&nbsp;»</h2>
   <div class="grid g3">
-    <div class="card"><h3>Si c'est faux</h3><p>Le coût par vidéo dépasse le prix, et l'utilisateur ne gagne plus de temps.</p></div>
-    <div class="card"><h3>Le test en phase 2</h3><p>10 produits réels à l'aveugle. C'est validé si 7 sur 10 sont publiables en 3 essais au plus.</p></div>
-    <div class="card"><h3>Plan B</h3><p>Des scènes toutes prêtes à paramétrer. Moins libre, mais plus fiable.</p></div>
+    <div class="card"><h3>Pourquoi elle</h3><p>Le terrain la contredit déjà : des fondateurs bricolent gratuitement et ne paient pas sans preuve de ventes.</p></div>
+    <div class="card"><h3>Le test en phase 2</h3><p>Entretiens, puis une page de prix. Je change de cible si moins d'un tiers a déjà payé, ou si moins de 5 % cliquent.</p></div>
+    <div class="card"><h3>Deuxième risque</h3><p>La qualité : 7 vidéos sur 10 publiables en 3 essais, sinon des scènes prêtes à paramétrer.</p></div>
   </div>
   <span class="num">12</span>
 </section>
