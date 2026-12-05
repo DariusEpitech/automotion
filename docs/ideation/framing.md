@@ -6,7 +6,12 @@
 
 Les petites équipes qui vendent un produit numérique (app, SaaS, boutique en ligne) doivent publier chaque semaine des vidéos verticales (TikTok, Reels, Shorts) pour exister, mais **montrer leur vrai produit en mouvement, proprement, coûte trop de temps ou trop d'argent**. Résultat : elles publient peu, ou publient des vidéos génériques qui ne montrent pas ce qu'elles vendent. **(H1, H2, H4)**
 
-Ce qu'on a vu sur le terrain : _à compléter avec 2 ou 3 faits tirés des fiches (fréquence réelle, temps passé, montant dépensé)._
+Ce qu'on a vu sur le terrain (observations publiques, en attente d'entretiens) :
+- Temps : 1 à 2 jours par semaine au démarrage, encore 3 à 5 h ensuite pour produire ses vidéos (obs01, obs03, obs08) → H1 confirmée.
+- Ce qui convertit, c'est la vraie interface lisible, pas un habillage (obs02, obs03, obs07) → H2 confirmée ; les vidéos IA sont jugées « génériques » (obs02) → H3 confirmée.
+- Prix : agences 1 000 à 5 000 $, mais monteurs dès 20 à 200 $ la vidéo courte (obs01, obs04) → H4 nuancée.
+- Payer un abonnement : plusieurs fondateurs bricolent gratuitement et refusent de payer sans preuve de conversion (obs04, obs07, obs08) → **H5 contredite pour l'instant**, à creuser en entretien.
+_À compléter avec les entretiens._
 
 ## 2. Personas
 
@@ -41,6 +46,7 @@ Ce que ce n'est pas : un générateur de vidéo « réaliste » à base de pixel
 | Générateurs vidéo IA (Veo, Sora, Runway, Kling) | Indirecte | Inventent des pixels : textes et écrans déformés, produit méconnaissable **(H3)** | Spectaculaire, rapide |
 | Avatars IA (HeyGen, Synthesia) | Indirecte | Une personne qui parle, pas le produit en action | Rassurant pour l'explicatif |
 | Outils de démo / capture (Screen Studio, Arcade, Supademo) | Directe | Partent d'un enregistrement réel, format horizontal, peu de mise en scène | Fidèles au produit, simples |
+| Assistant IA généraliste + enregistrement d'écran + CapCut (bricolage du fondateur) | Directe | Demande du temps et un œil de monteur ; le rendu reste inégal (obs04, obs06) | 0 € de plus, déjà sous la main |
 | Assistants IA qui codent des animations | Directe émergente | Demandent de savoir décrire et corriger une animation, pas de cadre de marque ni de publication | Puissants et flexibles |
 
 Notre angle : **fidélité au produit réel + qualité motion design + rythme hebdomadaire**. Aucune alternative ne réunit les trois. **(H, à valider)**
