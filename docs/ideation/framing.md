@@ -11,7 +11,7 @@ Ce que j'ai trouvé pour l'instant, dans des témoignages publics de fondateurs 
 - Le prix : une agence demande 1 000 à 5 000 $ pour une démo, mais on trouve des monteurs à 20 à 200 $ la vidéo courte (obs01, obs04).
 - Payer un abonnement : c'est là que ça coince. Plusieurs fondateurs bricolent gratuitement avec un assistant IA et refusent de payer tant qu'ils ne savent pas si les vidéos ramènent des clients (obs04, obs07, obs08).
 
-Les trois premiers points vont dans le sens du problème. Le dernier remet en cause le modèle économique, et c'est ce que je dois creuser en entretien. Ces observations ne remplacent pas les entretiens, qui restent à faire.
+Les trois premiers points vont dans le sens du problème. Le dernier remet en cause le modèle économique, et c'est la première chose à creuser en entretien. Pour cette phase, en accord avec mon référent, je m'en tiens à ces observations publiques : je porte le projet seul, en transition vers une autre équipe.
 
 ## Personas
 

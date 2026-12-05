@@ -9,7 +9,7 @@ Segments :
 - `freelance` : monteur ou motion designer indépendant
 - `createur` : créateur de contenu qui fait des vidéos sur des produits tech
 
-Les fiches `obs` sont des observations faites sur des forums et des blogs de fondateurs, pas des entretiens. Elles m'ont servi à préparer les questions. Je garde les liens des sources hors du dépôt.
+Les fiches `obs` sont des observations faites sur des forums et des blogs de fondateurs. Je porte ce projet seul, le temps de rejoindre une autre équipe : en accord avec mon référent pédagogique, j'ai limité le terrain de cette phase à ces observations publiques, sans entretien. Le guide d'entretien reste prêt pour la suite. Je garde les liens des sources hors du dépôt.
 
 | Fiche | Date | Segment | Hypothèses | Ce qui en ressort |
 |---|---|---|---|---|
