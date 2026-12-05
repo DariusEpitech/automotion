@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Automotion, pitch T7</title>
+<style>
+@page{size:1920px 1080px;margin:0}
+:root{--bg:#0d0a1f;--ink:#f4f3ff;--mute:#b7b3d9;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--a:#6d5cff;--c:#22d3ee;--warn:#fbbf24}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter","Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1920px;height:1080px;padding:110px 140px;position:relative;overflow:hidden;page-break-after:always;break-after:page;
+  background:radial-gradient(90% 90% at 100% 0%,#22d3ee22 0%,#3b82f622 30%,transparent 65%),var(--bg)}
+section:last-child{page-break-after:auto;break-after:auto}
+.k{font-size:26px;letter-spacing:4px;text-transform:uppercase;color:var(--c);margin:0 0 24px;font-weight:600}
+h1{font-size:120px;line-height:1;margin:0 0 30px;letter-spacing:-4px}
+h2{font-size:72px;line-height:1.08;margin:0 0 56px;letter-spacing:-2px;max-width:1500px}
+p,li{font-size:36px;line-height:1.45;color:var(--mute)}
+ul{margin:0;padding-left:40px}
+li{margin-bottom:18px}
+b{color:var(--ink)}
+.grid{display:grid;gap:32px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px}
+.card h3{font-size:38px;margin:0 0 16px;color:var(--ink)}
+.card p{font-size:30px;margin:0}
+.big{font-size:96px;font-weight:800;line-height:1;color:var(--c);margin-bottom:16px}
+.todo{border:3px dashed var(--warn);color:var(--warn);border-radius:28px;padding:36px;font-size:30px}
+.todo b{color:var(--warn)}
+.src{position:absolute;left:140px;bottom:56px;font-size:20px;color:#8f8ab8}
+.num{position:absolute;right:140px;bottom:56px;font-size:22px;color:#8f8ab8}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:20px 18px;border-bottom:1px solid var(--line);font-size:30px;vertical-align:top}
+th{color:var(--c);font-weight:600;font-size:26px;text-transform:uppercase;letter-spacing:2px}
+td:first-child{color:var(--ink);font-weight:600}
+.flow{display:flex;align-items:center;gap:28px}
+.arrow{font-size:64px;color:var(--c)}
+.frame{border:3px solid rgba(255,255,255,.55);border-radius:36px;width:220px;height:390px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;color:var(--mute);padding:20px}
+.tag{display:inline-block;font-size:22px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin-top:14px}
+</style>
+</head>
+<body>
+
+<!-- 1. Titre -->
+<section style="display:flex;align-items:center;gap:90px">
+  <img src="../../assets/branding/logo.png" style="width:340px;height:340px" alt="">
+  <div>
+    <h1>Automotion</h1>
+    <p style="font-size:48px;color:var(--ink);margin:0 0 30px">Ton vrai produit, animé en vidéo verticale.</p>
+    <p style="margin:0">Projet de fin d'études Epitech MSc · Phase 1 : idéation</p>
+  </div>
+</section>
+
+<!-- 2. Accroche -->
+<section>
+  <p class="k">Dimanche, 23 h</p>
+  <h2>Une fondatrice passe sa soirée sur CapCut pour 20 secondes de vidéo.</h2>
+  <p style="max-width:1400px">Lundi, elle publie. La vidéo ressemble à toutes les autres, et son produit y est illisible.</p>
+  <div class="todo" style="margin-top:60px"><b>À compléter après entretiens :</b> remplacer par une scène réellement observée (anonyme), avec la durée et l'outil cités.</div>
+  <span class="num">2</span>
+</section>
+
+<!-- 3. Problème -->
+<section>
+  <p class="k">Le problème</p>
+  <h2>Montrer son vrai produit en mouvement coûte trop de temps ou trop d'argent.</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Le rythme</h3><p>TikTok, Reels, Shorts : il faut publier chaque semaine.</p></div>
+    <div class="card"><h3>Le rendu</h3><p>Les modèles sont génériques ; l'interface n'est qu'une capture posée.</p></div>
+    <div class="card"><h3>La fidélité</h3><p>La vidéo générée par IA déforme écrans et textes.</p></div>
+  </div>
+  <span class="num">3</span>
+</section>
+
+<!-- 4. Terrain -->
+<section>
+  <p class="k">Ce que dit le terrain</p>
+  <h2>Entretiens menés selon la méthode «&nbsp;The Mom Test&nbsp;».</h2>
+  <div class="grid g3">
+    <div class="todo"><b>x / y</b><br>personnes publient moins qu'elles le voudraient</div>
+    <div class="todo"><b>~ h</b><br>passées sur la dernière vidéo produit</div>
+    <div class="todo"><b>€</b><br>dépensés par vidéo via un freelance</div>
+  </div>
+  <div class="todo" style="margin-top:40px"><b>À compléter après entretiens :</b> nombre d'entretiens, segments, une citation courte anonyme, hypothèses confirmées / infirmées (docs/ideation/field-evidence).</div>
+  <span class="num">4</span>
+</section>
+
+<!-- 5. Personas -->
+<section>
+  <p class="k">Pour qui</p>
+  <h2>Deux personas, une cible prioritaire.</h2>
+  <div class="grid g2">
+    <div class="card"><span class="tag" style="margin:0 0 20px;color:var(--c);border-color:var(--c)">Cible 1</span><h3>Léa, fondatrice d'une app ou d'un SaaS</h3><p>Équipe de 1 à 10. La vidéo passe après le produit, le support et la vente. Bricole avec CapCut ou Canva.<br><br><b>Pourquoi elle d'abord :</b> douleur fréquente, décide seule, paie déjà des outils.</p></div>
+    <div class="card"><span class="tag" style="margin:0 0 20px">Cible 2</span><h3>Karim, chargé de com' seul en PME</h3><p>2 à 3 vidéos par semaine. Freelance pour les temps forts, Canva pour le reste.<br><br><b>Limite :</b> budget freelance incompatible avec un rythme hebdomadaire.</p></div>
+  </div>
+  <span class="num">5</span>
+</section>
+
+<!-- 6. Alternatives -->
+<section>
+  <p class="k">Alternatives</p>
+  <h2 style="margin-bottom:36px">Personne ne réunit fidélité, qualité et rythme.</h2>
+  <table>
+    <tr><th>Aujourd'hui</th><th>Ce qui coince</th><th>Pourquoi on l'utilise quand même</th></tr>
+    <tr><td>Canva, CapCut</td><td>Rendu générique, UI non animée</td><td>Gratuit ou ≈ 12–24 €/mois</td></tr>
+    <tr><td>Freelance motion</td><td>≈ 230–500 € pour 30 s</td><td>Rendu pro</td></tr>
+    <tr><td>Vidéo IA (Veo, Sora…)</td><td>Écrans et textes déformés</td><td>Spectaculaire, rapide</td></tr>
+    <tr><td>Avatars IA (HeyGen…)</td><td>Une personne parle, le produit ne bouge pas</td><td>Rassurant, 29–149 $/mois</td></tr>
+    <tr><td>Outils de capture animée</td><td>Horizontal, peu de mise en scène</td><td>Fidèles au produit</td></tr>
+  </table>
+  <span class="src">Sources : codeur.com (tarifs motion design), heygen.com/pricing, siecledigital.fr (Canva Pro), consultés le 04/12/2026</span>
+  <span class="num">6</span>
+</section>
+
+<!-- 7. Proposition de valeur -->
+<section>
+  <p class="k">La proposition</p>
+  <h2>De ce que tu as déjà à une vidéo prête.</h2>
+  <div class="flow">
+    <div class="card" style="flex:1"><h3>Ton produit</h3><p>URL du site, captures de l'app, même un croquis.</p></div>
+    <div class="arrow">→</div>
+    <div class="card" style="flex:1"><h3>Une phrase</h3><p>« Montre que l'envoi se fait en un clic. »</p></div>
+    <div class="arrow">→</div>
+    <div class="card" style="flex:1"><h3>Une vidéo 9:16</h3><p>15 à 30 s, ta vraie interface animée, modifiable en langage naturel.</p></div>
+  </div>
+  <p style="margin-top:60px"><b>Bénéfice visé :</b> passer d'une soirée par vidéo à quelques minutes de relecture. <span style="color:var(--warn)">(à confirmer sur le terrain)</span></p>
+  <span class="num">7</span>
+</section>
+
+<!-- 8. Storyboard -->
+<section>
+  <p class="k">Storyboard (pas un prototype)</p>
+  <h2 style="margin-bottom:44px">À quoi ressemblerait une vidéo.</h2>
+  <div class="flow" style="gap:30px">
+    <div class="frame">Accroche<br>« Envoyé au mauvais destinataire ? »</div>
+    <div class="frame">La vraie interface glisse à l'écran</div>
+    <div class="frame">Le curseur clique, l'action se joue</div>
+    <div class="frame">Notification en verre, ressort doux</div>
+    <div class="frame">Logo + appel à l'action</div>
+    <div class="frame" style="border-style:dashed">Variante pour chaque réseau</div>
+  </div>
+  <span class="num">8</span>
+</section>
+
+<!-- 9. Faisabilité technique -->
+<section>
+  <p class="k">Faisabilité · technique</p>
+  <h2>Faisable sans matériel spécifique. Le verrou, c'est la qualité constante.</h2>
+  <ul>
+    <li><b>Lire le produit :</b> capture de site, vision sur captures, import manuel.</li>
+    <li><b>Animer :</b> un LLM qui écrit l'animation en code, ou des scènes paramétrées.</li>
+    <li><b>Rendre :</b> HTML → MP4 image par image (moteurs ouverts ou sous licence), FFmpeg.</li>
+    <li><b>Publier :</b> TikTok garde en privé tout ce que publie une app non auditée ; Instagram 100 publications / 24 h ; YouTube 100 envois / jour.</li>
+  </ul>
+  <span class="src">Sources : developers.tiktok.com, developers.facebook.com, developers.google.com/youtube (04/12/2026). Choix de stack : phase 2.</span>
+  <span class="num">9</span>
+</section>
+
+<!-- 10. Faisabilité juridique -->
+<section>
+  <p class="k">Faisabilité · juridique</p>
+  <h2>Trois contraintes qui pèsent sur le produit.</h2>
+  <div class="grid g3">
+    <div class="card"><h3>RGPD</h3><p>Responsable pour les comptes ; sous-traitant (art. 28) pour les captures contenant des données de tiers.</p></div>
+    <div class="card"><h3>AI Act, art. 50</h3><p>Marquage lisible par machine des vidéos générées, applicable depuis le 2/08/2026.</p></div>
+    <div class="card"><h3>Licences</h3><p>GSAP gratuit interdit dans un outil d'animation sans code. Musique : bibliothèques commerciales uniquement sur TikTok business.</p></div>
+  </div>
+  <span class="src">Sources : cnil.fr, règl. (UE) 2024/1689 art. 50 et 2026/1744, gsap.com/community/standard-license, ads.tiktok.com</span>
+  <span class="num">10</span>
+</section>
+
+<!-- 11. Économie -->
+<section>
+  <p class="k">Faisabilité · économique</p>
+  <h2>Le coût d'une vidéo dépend surtout du nombre d'essais.</h2>
+  <div class="grid g3">
+    <div class="card"><div class="big">≈ 2–3 €</div><p>coût variable par vidéo (LLM ≈ 0,8 $ par essai × 3, rendu ≈ 0,1 €)</p></div>
+    <div class="card"><div class="big">29–49 €</div><p>abonnement mensuel envisagé pour ≈ 8 vidéos <span style="color:var(--warn)">(à valider)</span></p></div>
+    <div class="card"><div class="big">&gt; 50 %</div><p>marge brute visée si ≤ 3 essais par vidéo</p></div>
+  </div>
+  <p style="margin-top:44px">Hors infrastructure : équipe, support, acquisition, juridique, licences, audit TikTok.</p>
+  <span class="src">Hypothèses : 200 k tokens entrée + 40 k sortie par essai à 2 $ / 10 $ par M (tarifs publics) ; 1 vCPU-h à ≈ 0,024 € (hetzner.com)</span>
+  <span class="num">11</span>
+</section>
+
+<!-- 12. Hypothèse risquée -->
+<section>
+  <p class="k">L'hypothèse la plus risquée</p>
+  <h2>« Une vidéo générée est jugée publiable en 3 essais maximum. »</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Si c'est faux</h3><p>Le coût par vidéo explose et la promesse de gain de temps tombe.</p></div>
+    <div class="card"><h3>Test phase 2</h3><p>10 produits réels à l'aveugle. Réussite : 7/10 publiables en ≤ 3 essais.</p></div>
+    <div class="card"><h3>Plan B</h3><p>Bibliothèque de scènes paramétrées : moins libre, plus fiable.</p></div>
+  </div>
+  <span class="num">12</span>
+</section>
+
+<!-- 13. Équipe -->
+<section>
+  <p class="k">On recrute</p>
+  <h2>Cinq rôles pour la phase 2.</h2>
+  <div class="grid g5">
+    <div class="card" style="padding:32px"><h3>Product / UX</h3><p>Entretiens, parcours, priorités</p></div>
+    <div class="card" style="padding:32px"><h3>Front motion</h3><p>Animations belles et fidèles</p></div>
+    <div class="card" style="padding:32px"><h3>Back / pipeline</h3><p>Import, rendu, export</p></div>
+    <div class="card" style="padding:32px"><h3>IA (LLM)</h3><p>Intention → animation, évaluation</p></div>
+    <div class="card" style="padding:32px"><h3>DevOps rendu</h3><p>Coût par vidéo maîtrisé</p></div>
+  </div>
+  <p style="margin-top:50px">Chaque fiche sépare l'<b>indispensable</b> de ce qui <b>s'apprend sur le projet</b> (docs/recruitment).</p>
+  <span class="num">13</span>
+</section>
+
+<!-- 14. Free Agent -->
+<section>
+  <p class="k">Free Agent</p>
+  <h2>Darius Pessin</h2>
+  <div class="grid g2">
+    <div class="card"><h3>Ce que j'apporte</h3><p>Développeur full-stack, 3 ans d'expérience.<br>Node.js / TypeScript, NestJS, Nuxt.<br>Docker, déploiement continu.</p></div>
+    <div class="card"><h3>Ce qui me motive</h3><p>Alternance en agence web : produits livrés à de vrais clients.<br>Exploration de la vidéo générée par le code et de l'IA appliquée.</p></div>
+  </div>
+  <span class="num">14</span>
+</section>
+
+<!-- 15. Fin -->
+<section style="display:flex;flex-direction:column;justify-content:center">
+  <img src="../../assets/branding/logo.png" style="width:200px;height:200px;margin-bottom:40px" alt="">
+  <h1 style="font-size:96px">Merci. Questions ?</h1>
+  <p>Vitrine, teaser et dossiers : dépôt du projet.</p>
+</section>
+
+</body>
+</html>
