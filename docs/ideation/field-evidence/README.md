@@ -15,6 +15,17 @@ Coordonnées et preuves de consentement : **hors du dépôt** (fichier perso), a
 
 ## Index
 
+Les fiches `obsNN` sont des **observations de sources publiques** (forums et blogs de fondateurs), pas des entretiens : elles ne remplacent pas les entretiens, elles orientent les questions. Sources gardées hors dépôt.
+
+
 | Fiche | Date | Segment | Hypothèse testée | Verdict |
 |---|---|---|---|---|
-| _à remplir_ | | | | confirmée / infirmée / nuancée |
+| _entretiens : à remplir_ | | | | confirmée / infirmée / nuancée |
+| [obs01](2024-01-10-fondateur-obs01.md) | 2024-01-10 | fondateur | H1, H4 | H1 confirmée, H4 nuancée |
+| [obs02](2026-10-10-fondateur-obs02.md) | 2026-10-10 | fondateur | H3, H2 | H3 confirmée, H2 nuancée |
+| [obs03](2026-07-12-fondateur-obs03.md) | 2026-07-12 | fondateur | H1, H2 | confirmées |
+| [obs04](2026-05-06-fondateur-obs04.md) | 2026-05-06 | fondateur | H4, H5 | H4 confirmée, H5 contredite en partie |
+| [obs05](2026-04-01-fondateur-obs05.md) | 2026-04-01 | fondateur | hypothèse risquée | nuancée |
+| [obs06](2026-07-29-createur-obs06.md) | 2026-07-29 | createur | hypothèse risquée | contredite pour une IA laissée seule |
+| [obs07](2026-03-01-fondateur-obs07.md) | ~2026-03 | fondateur | H2, H5 | H2 confirmée, H5 nuancée |
+| [obs08](2026-10-10-fondateur-obs08.md) | 2026-10-10 | fondateur | H1, H5 | H1 confirmée, H5 contredite en l'état |
