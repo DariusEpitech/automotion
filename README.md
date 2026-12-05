@@ -1,6 +1,6 @@
 # Automotion
 
-Projet de fin d'études Epitech (MSc), phase 1 : idéation. Aucun code produit en T7.
+Projet de fin d'études Epitech (MSc), phase 1 : idéation. Le sujet interdit tout code produit en T7.
 
 | Livrable | Emplacement |
 |---|---|

@@ -1,6 +1,6 @@
 # Développeur·se back / pipeline
 
-**Mission** : orchestrer la chaîne import → génération → rendu → export : files d'attente, stockage des médias, comptes, facturation.
+**Mission** : tu orchestres la chaîne import → génération → rendu → export : files d'attente, stockage des médias, comptes, facturation.
 
 **Indispensable**
 - Une API back en production ou en projet sérieux (Node, Python, Go…)

@@ -1,6 +1,6 @@
 # Product Owner / UX
 
-**Mission** : faire en sorte que Léa sorte une vidéo publiable sans rien savoir du motion design. Tenir le lien avec les utilisateurs, prioriser, concevoir le parcours (import du produit → intention → relecture → export).
+**Mission** : tu permets à Léa de sortir une vidéo publiable sans rien connaître au motion design. Tu tiens le lien avec les utilisateurs, tu priorises et tu conçois le parcours (import du produit → intention → relecture → export).
 
 **Indispensable**
 - Avoir mené des entretiens utilisateurs et en tirer des décisions

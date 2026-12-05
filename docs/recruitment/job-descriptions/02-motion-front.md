@@ -1,6 +1,6 @@
 # Développeur·se front « motion »
 
-**Mission** : rendre les animations belles et fidèles : interfaces en mouvement, ressorts, flous, transitions, au format 9:16.
+**Mission** : tu fais des animations belles et fidèles au produit : interfaces en mouvement, ressorts, flous, transitions, au format 9:16.
 
 **Indispensable**
 - HTML / CSS solides (mise en page, transformations, filtres)

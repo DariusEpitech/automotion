@@ -10,13 +10,13 @@
 
 - Hypothèse risquée : une vidéo générée automatiquement peut être produite vite et sans retouche.
 
-## Ce que j'ai observé (faits, pas opinions)
+## Ce que j'ai observé (faits)
 
-- Un agent IA qui pilote le navigateur en direct donne une vidéo saccadée (8 à 12 s de réflexion par action) : inutilisable.
-- Avec deux passes (exploration puis rejeu), une vidéo prend 3 à 8 minutes à produire.
-- Pendant ce temps, les outils de démo interactive (copie HTML de l'interface) ont progressé et contournent ces problèmes.
+- Son agent IA pilotait le navigateur en direct et réfléchissait 8 à 12 s par action : la vidéo saccadait, il l'a jugée inutilisable.
+- En deux passes (exploration puis rejeu), il produisait une vidéo en 3 à 8 minutes.
+- Pendant ce temps, les outils de démo interactive, qui copient l'interface en HTML, ont contourné ces problèmes.
 
 ## Ce que ça change
 
-- Hypothèse risquée : nuancée. Le rendu n'est pas forcément le goulot, la latence et la concurrence des démos HTML le sont.
-- Faisabilité : ne pas piloter le produit en direct ; partir d'une reconstitution HTML de l'interface, rendue image par image.
+- Hypothèse risquée : nuancée. La latence et la concurrence des démos HTML l'ont freiné plus que le rendu.
+- Faisabilité : on évite de piloter le produit en direct et on part d'une reconstitution HTML de l'interface, rendue image par image.

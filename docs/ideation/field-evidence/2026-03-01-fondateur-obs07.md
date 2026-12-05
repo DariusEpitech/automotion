@@ -11,15 +11,15 @@
 - H2 : les fondateurs veulent montrer leur vraie interface.
 - H5 : la vidéo produit est assez importante pour qu'on paie.
 
-## Ce que j'ai observé (faits, pas opinions)
+## Ce que j'ai observé (faits)
 
-- Une équipe n'a finalement mis que des images fixes : aucun format vidéo ne lui convenait.
+- Une équipe a publié des images fixes : aucun format vidéo ne lui convenait.
 - Plusieurs répondants veulent voir le produit en action ; l'un saute les lancements qui n'ont que des animations explicatives.
-- Plusieurs disent que la vidéo n'influence pas leur vote, mais influence l'inscription ou l'achat.
-- Une équipe a refait sa vidéo plusieurs fois parce que le positionnement changeait, chaque fois en repartant de zéro.
+- Plusieurs votent sans regarder la vidéo, puis la regardent avant de s'inscrire ou d'acheter.
+- Une équipe a refait sa vidéo à chaque changement de positionnement, en repartant de zéro.
 
 ## Ce que ça change
 
 - H2 : confirmée (montrer le produit réel).
-- H5 : nuancée. La vidéo est utile mais pas décisive pour tous ; elle compte surtout pour convertir.
-- Exigence : une vidéo qu'on peut modifier après coup (texte, ordre, durée) sans tout refaire.
+- H5 : nuancée. La vidéo pèse sur l'inscription et l'achat, moins sur le vote.
+- Exigence : l'utilisateur doit pouvoir modifier texte, ordre et durée sans tout refaire.

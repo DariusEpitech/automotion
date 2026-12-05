@@ -1,8 +1,8 @@
 # Preuves terrain
 
 Une fiche par entretien ou observation : `AAAA-MM-JJ-segment-nn.md` (copier `_modele.md`).
-Aucune fiche ne doit permettre d'identifier la personne ni son entreprise : pas de nom, pas de marque, pas de ville précise, pas de capture d'écran de son compte.
-Coordonnées et preuves de consentement : **hors du dépôt** (fichier perso), avec le même identifiant `segment-nn`.
+Une fiche ne contient ni nom, ni marque, ni ville précise, ni capture d'écran d'un compte : personne ne doit pouvoir reconnaître la personne ou son entreprise.
+Je garde coordonnées et preuves de consentement **hors du dépôt**, dans un fichier personnel, sous le même identifiant `segment-nn`.
 
 ## Segments interrogés
 
@@ -10,13 +10,12 @@ Coordonnées et preuves de consentement : **hors du dépôt** (fichier perso), a
 |---|---|---|
 | `fondateur` | Fondateur·rice d'une app, d'un SaaS ou d'une boutique en ligne (1 à 10 personnes) | Doit montrer son produit en vidéo verticale sans équipe marketing |
 | `marketeur` | Chargé·e de communication / marketing seul·e dans une PME | Produit des vidéos chaque semaine, budget serré |
-| `freelance` | Monteur·se ou motion designer indépendant·e | Connaît le prix, les délais et ce que les clients demandent vraiment |
+| `freelance` | Monteur·se ou motion designer indépendant·e | Connaît les prix, les délais et les demandes des clients |
 | `createur` | Créateur·rice de contenu qui fait des vidéos « tech / produit » | Utilise déjà les outils, sait ce qui marche en vertical |
 
 ## Index
 
-Les fiches `obsNN` sont des **observations de sources publiques** (forums et blogs de fondateurs), pas des entretiens : elles ne remplacent pas les entretiens, elles orientent les questions. Sources gardées hors dépôt.
-
+Les fiches `obsNN` sont des **observations de sources publiques** (forums et blogs de fondateurs). Elles orientent les questions d'entretien sans remplacer les entretiens. Je garde les sources hors dépôt.
 
 | Fiche | Date | Segment | Hypothèse testée | Verdict |
 |---|---|---|---|---|

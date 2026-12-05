@@ -1,6 +1,6 @@
 # Ingénieur·e IA (LLM)
 
-**Mission** : transformer une intention et des captures en un plan de vidéo puis en animation, de façon fiable et vérifiable : prompts, outils, évaluation automatique de la qualité.
+**Mission** : tu transformes une intention et des captures en plan de vidéo, puis en animation, avec des résultats fiables et vérifiables : prompts, outils, évaluation automatique de la qualité.
 
 **Indispensable**
 - Avoir intégré une API de LLM (appels d'outils, sorties structurées)

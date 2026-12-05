@@ -1,6 +1,6 @@
 # DevOps / infrastructure de rendu
 
-**Mission** : faire tourner les rendus vidéo à coût maîtrisé : conteneurs, navigateur sans interface, montée en charge, surveillance, sauvegardes.
+**Mission** : tu fais tourner les rendus vidéo sans dépasser le budget par vidéo : conteneurs, navigateur sans interface, montée en charge, surveillance, sauvegardes.
 
 **Indispensable**
 - Docker et un déploiement réel (CI/CD)

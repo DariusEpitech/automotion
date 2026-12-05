@@ -10,13 +10,13 @@
 
 - Hypothèse risquée : un LLM qui écrit l'animation en code donne un rendu publiable.
 
-## Ce que j'ai observé (faits, pas opinions)
+## Ce que j'ai observé (faits)
 
-- Malgré un cahier des charges de plusieurs pages (format, durées, palette, sous-titres), le MP4 obtenu est techniquement correct mais ressemble à un PowerPoint animé : cercles, barres, grands chiffres.
-- Les interfaces et les preuves visuelles demandées ont disparu.
-- Son analyse : les exigences techniques se vérifient facilement, la direction artistique non ; sans précision visuelle, l'IA retombe sur des formes génériques.
+- Elle a fourni un cahier des charges de plusieurs pages (format, durées, palette, sous-titres). Le MP4 respecte la technique et ressemble à un PowerPoint animé : cercles, barres, grands chiffres.
+- L'IA a laissé de côté les interfaces et les preuves visuelles demandées.
+- Son analyse : on vérifie vite les exigences techniques, et difficilement la direction artistique. Sans consigne visuelle précise, l'IA retombe sur des formes génériques.
 
 ## Ce que ça change
 
-- Hypothèse risquée : **contredite pour une IA laissée seule**. Il faut une direction visuelle outillée (références, gabarits, vérification image par image), pas seulement un prompt détaillé.
-- Exigence : la valeur d'Automotion est dans ce savoir-faire motion encadré, pas dans l'appel au LLM.
+- Hypothèse risquée : **contredite pour une IA laissée seule**. Un prompt détaillé ne suffit pas : il faut une direction visuelle outillée (références, gabarits, vérification image par image).
+- Exigence : Automotion apporte ce savoir-faire motion encadré ; l'appel au LLM ne suffit pas.

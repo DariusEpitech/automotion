@@ -11,7 +11,7 @@
 - H1 :
 - H2 :
 
-## Ce que j'ai observé (faits, pas opinions)
+## Ce que j'ai observé (faits)
 
 - Dernière vidéo produit publiée : quand, comment, combien de temps, combien d'argent
 - Outil ou personne utilisé :
