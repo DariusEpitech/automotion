@@ -1,25 +1,23 @@
-# Observation obs01 (source publique)
+# obs01 : observation sur un forum de fondateurs
 
-- **Date** : 2024-01-10 (date de publication)
-- **Forme** : observation de source publique (retour d'expérience d'un fondateur sur un forum de fondateurs indépendants)
-- **Segment** : fondateur
-- **Profil anonymisé** : cofondateur d'une petite startup d'IA (extension de navigateur), 4 comptes vidéo courts, plus de 100 vidéos publiées
-- **Consentement** : sans objet, publication publique ; auteur non identifié ici, source gardée hors dépôt
+Date de publication : 10/01/2024
+Segment : fondateur
+Qui : cofondateur d'une petite startup d'IA (une extension de navigateur), 4 comptes de vidéos courtes, plus de 100 vidéos publiées.
+Source publique, auteur non nommé ici, lien gardé hors dépôt.
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
-- H1 : produire des vidéos produit prend trop de temps à une petite équipe.
-- H4 : un monteur coûte trop cher pour un rythme hebdomadaire.
+H1 : faire des vidéos produit prend trop de temps à une petite équipe.
+H4 : un monteur coûte trop cher pour tenir un rythme hebdomadaire.
 
-## Ce que j'ai observé (faits)
+## Ce qu'il raconte
 
-- Il écrit, filme et monte seul les vidéos qui montrent le produit : 1 à 2 jours par semaine au début, 3 à 5 h par semaine ensuite.
-- Matériel : téléphone, trépied à 20 $, CapCut gratuit.
-- Il cite des tarifs de monteurs de 20 à 200 $ par vidéo courte et conseille de monter soi-même les 10 à 20 premières.
-- Il compte environ 300 000 vues pour une centaine d'e-mails, souvent hors cible.
+Il écrit, filme et monte tout seul. Au début ça lui prenait 1 à 2 jours par semaine, maintenant 3 à 5 h. Son matériel : un téléphone, un trépied à 20 $ et CapCut gratuit.
+Il cite des monteurs entre 20 et 200 $ la vidéo courte, et conseille de monter soi-même les 10 à 20 premières.
+Environ 300 000 vues lui ont rapporté une centaine d'e-mails, souvent pas la bonne cible.
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- H1 : confirmée. Il y passe encore 3 à 5 h par semaine une fois rodé.
-- H4 : nuancée. Des monteurs prennent 20 $ ; à 200 $ la vidéo, un rythme hebdomadaire coûte 800 $ par mois.
-- Nouvelle question : la production bloque-t-elle plus que la distribution et la conversion ?
+H1 confirmée : même rodé, il y passe encore 3 à 5 h par semaine.
+H4 nuancée : on trouve des monteurs à 20 $. À 200 $ la vidéo, un rythme d'une par semaine revient à 800 $ par mois.
+À creuser : est-ce que la production bloque plus que la diffusion ?

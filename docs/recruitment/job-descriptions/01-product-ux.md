@@ -1,12 +1,10 @@
 # Product Owner / UX
 
-**Mission** : tu permets à Léa de sortir une vidéo publiable sans rien connaître au motion design. Tu tiens le lien avec les utilisateurs, tu priorises et tu conçois le parcours (import du produit → intention → relecture → export).
+Ton rôle : faire en sorte que quelqu'un qui n'y connaît rien en motion design sorte une vidéo publiable. Tu restes en contact avec les utilisateurs, tu décides des priorités et tu dessines le parcours, de l'import du produit jusqu'à l'export de la vidéo.
 
-**Indispensable**
-- Avoir mené des entretiens utilisateurs et en tirer des décisions
-- Maquetter un parcours (Figma ou équivalent)
-- Écrire des user stories testables
+Il te faut déjà :
+- avoir mené des entretiens utilisateurs et en avoir tiré des décisions ;
+- savoir maquetter un parcours sur Figma ou un outil proche ;
+- savoir écrire des user stories qu'on peut tester.
 
-**S'apprend sur le projet**
-- Les codes de la vidéo verticale (rythme, accroche des 2 premières secondes)
-- Mesurer l'usage (analytics produit)
+Tu apprendras sur le projet les codes de la vidéo verticale (rythme, accroche dans les 2 premières secondes) et la mesure de l'usage avec des outils d'analytics.

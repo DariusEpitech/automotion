@@ -1,53 +1,46 @@
-# Automotion : dossier de cadrage
+# Automotion : cadrage
 
-> Brouillon du 04/12. Je marque **(H)** chaque affirmation qu'aucune fiche de `field-evidence/` ne confirme encore. Quand une fiche la confirme, je remplace (H) par le lien vers la fiche ; si le terrain la contredit, je réécris la phrase.
+## Le problème
 
-## 1. Le problème
+Une petite équipe qui vend une app, un SaaS ou une boutique en ligne doit publier des vidéos verticales presque chaque semaine (TikTok, Reels, Shorts). Faire une vidéo propre où l'on voit le produit fonctionner lui prend des heures, ou lui coûte un monteur. Du coup elle publie peu, ou elle poste des vidéos génériques où le produit n'apparaît presque pas.
 
-Une petite équipe qui vend une app, un SaaS ou une boutique en ligne doit publier des vidéos verticales chaque semaine sur TikTok, Reels et Shorts. Montrer son vrai produit en mouvement, proprement, lui coûte des heures ou des centaines d'euros. Elle publie donc peu, ou poste des vidéos génériques où son produit n'apparaît pas. **(H1, H2, H4)**
+Ce que j'ai trouvé pour l'instant, dans des témoignages publics de fondateurs (les fiches `obs` de `field-evidence/`) :
 
-Constats tirés d'observations publiques, en attendant les entretiens :
-- Temps : les fondateurs passent 1 à 2 jours par semaine sur leurs vidéos au démarrage, puis encore 3 à 5 h (obs01, obs03, obs08). H1 confirmée.
-- Ce qui convertit, d'après eux, c'est la vraie interface, lisible à l'écran, sans habillage (obs02, obs03, obs07). H2 confirmée. Ils jugent les vidéos IA « génériques » (obs02). H3 confirmée.
-- Prix : une agence demande 1 000 à 5 000 $, mais certains monteurs facturent 20 à 200 $ la vidéo courte (obs01, obs04). H4 nuancée.
-- Abonnement : plusieurs fondateurs bricolent gratuitement et refusent de payer sans preuve de conversion (obs04, obs07, obs08). H5 contredite pour l'instant ; je la creuse en entretien.
+- Le temps : un fondateur passait 1 à 2 jours par semaine sur ses vidéos au début, et encore 3 à 5 h une fois rodé (obs01). D'autres disent la même chose (obs03, obs08).
+- Ce qui marche, d'après eux, c'est de voir la vraie interface, assez longtemps pour la lire (obs02, obs03, obs07). Un fondateur a abandonné les outils de vidéo IA parce qu'ils ne savent pas à quoi ressemble son app (obs02).
+- Le prix : une agence demande 1 000 à 5 000 $ pour une démo, mais on trouve des monteurs à 20 à 200 $ la vidéo courte (obs01, obs04).
+- Payer un abonnement : c'est là que ça coince. Plusieurs fondateurs bricolent gratuitement avec un assistant IA et refusent de payer tant qu'ils ne savent pas si les vidéos ramènent des clients (obs04, obs07, obs08).
 
-_À compléter avec les entretiens._
+Les trois premiers points vont dans le sens du problème. Le dernier remet en cause le modèle économique, et c'est ce que je dois creuser en entretien. Ces observations ne remplacent pas les entretiens, qui restent à faire.
 
-## 2. Personas
+## Personas
 
-### Priorité 1 : Léa, fondatrice d'une petite app ou d'un SaaS (1 à 10 personnes)
-- **Journée type** : Léa gère le produit, le support et la vente. Elle tourne ses vidéos en dernier, souvent le dimanche soir.
-- **Contournement actuel** : elle filme l'écran de son téléphone et monte dans CapCut, ou part d'un modèle Canva. **(H2)**
-- **Limites** : le rendu fait amateur, l'interface reste petite et illisible, et chaque vidéo lui prend 2 à 4 h. **(H1)**
-- **Pourquoi elle d'abord** : elle ressent le problème chaque semaine, décide seule et paie déjà des outils SaaS.
+**Léa, fondatrice d'une petite app ou d'un SaaS (1 à 10 personnes). C'est elle que je vise en premier.**
+Elle s'occupe du produit, du support et de la vente. Les vidéos passent après, souvent le dimanche soir. Elle filme l'écran de son téléphone et monte dans CapCut, ou elle part d'un modèle Canva. Résultat : un rendu amateur, une interface trop petite pour être lue, et 2 à 4 h par vidéo. Je la choisis en premier parce qu'elle a le problème chaque semaine, qu'elle décide seule et qu'elle paie déjà des outils en ligne.
 
-### Priorité 2 : Karim, chargé de communication seul dans une PME
-- **Journée type** : Karim tient les réseaux sociaux, la newsletter et les salons. Il doit sortir 2 à 3 vidéos par semaine.
-- **Contournement actuel** : il confie les vidéos importantes à un freelance et fait le reste dans Canva. **(H4)**
-- **Limites** : son budget ne couvre pas un freelance chaque semaine, et le freelance livre en plusieurs jours.
+**Karim, seul à la com' dans une PME.**
+Il gère les réseaux, la newsletter et les salons, et doit sortir 2 ou 3 vidéos par semaine. Pour les vidéos importantes il passe par un freelance, le reste il le fait sur Canva. Son budget ne permet pas un freelance chaque semaine, et le freelance met plusieurs jours à livrer.
 
-### Segment mis de côté : agences et freelances motion
-Ils pourraient devenir clients comme concurrents. Je les réexamine en phase 2.
+Je laisse de côté les agences et les motion designers freelance pour l'instant. Ils pourraient être clients autant que concurrents, on verra en phase 2.
 
-## 3. Proposition de valeur
+## Proposition de valeur
 
-Léa fournit ce qu'elle a déjà (l'adresse de son site, des captures de son app, un croquis) et une intention en une phrase, par exemple « montre que l'envoi se fait en 1 clic ». Automotion en tire des vidéos verticales de 15 à 30 s où sa vraie interface s'anime avec le soin d'un motion designer : ressorts, flous de mouvement, raccords d'éléments, curseur qui guide l'œil.
+Léa donne ce qu'elle a déjà (l'adresse de son site, des captures de son app ou un croquis) et une phrase du genre « montre que l'envoi se fait en 1 clic ». Automotion lui rend une vidéo verticale de 15 à 30 s où sa vraie interface s'anime : les boutons réagissent, les écrans s'enchaînent, un curseur montre où regarder. Si quelque chose ne va pas, elle écrit ce qu'elle veut changer.
 
-Bénéfice visé : Léa passe d'environ 3 h (ou de plusieurs centaines d'euros) par vidéo à quelques minutes de relecture. La vidéo reste fidèle au produit et à la marque, et Léa la modifie en langage naturel. Chiffres à valider sur le terrain. **(H1, H4)**
+Le gain que j'espère : passer d'environ 3 h par vidéo (ou de plusieurs centaines d'euros) à quelques minutes de relecture. Ce chiffre vient des observations, je dois encore le confirmer en entretien.
 
-Automotion ne génère pas de pixels inventés et ne remplace pas un logiciel de montage.
+Automotion n'invente pas d'images comme les générateurs de vidéo IA, et ce n'est pas un logiciel de montage.
 
-## 4. Benchmark concurrentiel
+## Concurrence
 
-| Alternative | Type | Où elle échoue pour Léa et Karim | Pourquoi ils l'utilisent quand même |
-|---|---|---|---|
-| Canva, CapCut (modèles) | Indirecte | Rendu générique ; l'interface apparaît en image fixe, sans animation **(H2)** | Gratuit ou presque, déjà connu |
-| Freelance motion design | Directe | Trop cher pour un rythme hebdomadaire, délais, allers-retours **(H4)** | Rendu pro pour les temps forts |
-| Générateurs vidéo IA (Veo, Sora, Runway, Kling) | Indirecte | Ils inventent des pixels : textes et écrans déformés, produit méconnaissable **(H3)** | Spectaculaire, rapide |
-| Avatars IA (HeyGen, Synthesia) | Indirecte | Ils montrent une personne qui parle, pas le produit en action | Rassurant pour expliquer |
-| Outils de démo et de capture (Screen Studio, Arcade, Supademo) | Directe | Ils partent d'un enregistrement réel, en horizontal, avec peu de mise en scène | Fidèles au produit, simples |
-| Assistant IA généraliste + enregistrement d'écran + CapCut (bricolage du fondateur) | Directe | Le fondateur y passe du temps et doit savoir monter ; le rendu varie (obs04, obs06) | 0 € de plus, déjà sous la main |
-| Assistants IA généralistes qui écrivent du code d'animation | Directe émergente | L'utilisateur doit savoir décrire et corriger une animation ; rien ne cadre la marque ni la publication | Puissants et souples |
+Les modèles Canva ou CapCut sont gratuits ou presque et tout le monde les connaît. Le problème, c'est que les vidéos se ressemblent toutes et que l'interface apparaît en image fixe.
 
-Notre angle : fidélité au produit réel, qualité de motion design et rythme hebdomadaire. Aucune alternative du tableau ne combine les trois. **(H, à valider)**
+Un freelance en motion design fait un rendu pro, mais il coûte trop cher pour une vidéo par semaine et il faut compter plusieurs jours et des allers-retours. Les équipes le gardent pour les gros lancements.
+
+Les générateurs de vidéo IA (Veo, Sora, Runway, Kling) sont rapides et impressionnants, mais ils déforment les textes et les écrans. Le produit devient méconnaissable. Les avatars IA (HeyGen, Synthesia) montrent quelqu'un qui parle, pas le produit qui marche.
+
+Les outils de démo et de capture (Screen Studio, Arcade, Supademo) sont fidèles au produit puisqu'ils partent d'un vrai enregistrement. En revanche ils sortent surtout de l'horizontal, avec peu de mise en scène.
+
+Il y a aussi le bricolage : un assistant IA généraliste pour reconstruire l'interface, un enregistrement d'écran et un montage CapCut (obs04, obs06). Ça ne coûte rien de plus, mais il faut du temps et savoir monter, et le rendu varie beaucoup. Enfin, les assistants IA qui écrivent directement du code d'animation sont puissants, mais il faut savoir décrire et corriger une animation, et rien ne garantit le respect de la marque.
+
+Ce que je n'ai trouvé nulle part : un outil qui montre le vrai produit, avec une animation propre, à un rythme d'une vidéo par semaine. C'est la place que vise Automotion, à confirmer avec les entretiens.

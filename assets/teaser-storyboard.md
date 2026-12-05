@@ -1,15 +1,15 @@
-# Teaser (≤ 2 min, ≤ 300 Mo, 9:16 et 16:9)
+# Teaser
 
-But : faire ressentir la friction au spectateur, puis lui donner envie de rejoindre l'équipe. Le teaser montre la promesse en maquette ; il ne simule aucun produit.
+Contraintes du sujet : 2 minutes et 300 Mo au maximum. Le teaser doit faire sentir le problème puis donner envie de rejoindre l'équipe. Il montre l'idée en maquette, sans faire passer ça pour un vrai produit.
 
-| Temps | Plan | Texte à l'écran |
-|---|---|---|
-| 0–8 s | Timeline de montage surchargée, horloge qui file jusqu'à 23 h 40 | « Dimanche soir. Encore une vidéo à sortir. » |
-| 8–20 s | Fil de vidéos toutes identiques (modèles), puis une vidéo IA où le texte de l'appli se déforme | « Générique. Ou faux. » |
-| 20–35 s | Facture freelance qui s'empile semaine après semaine | « Ou hors budget. » |
-| 35–60 s | Un croquis + une capture + une phrase → la vraie interface s'anime en vertical (rendu motion soigné) | « Ton vrai produit. En mouvement. » |
-| 60–80 s | 3 variantes de la même vidéo pour 3 réseaux | « Quelques minutes au lieu d'une soirée. » |
-| 80–100 s | Les 5 rôles recherchés en cartes animées | « On construit ça. Il nous manque toi. » |
-| 100–110 s | Logo Automotion | lien vitrine |
+Déroulé prévu :
 
-Réalisation : animation codée (HTML/CSS rendu image par image), musique libre de droits, aucune personne réelle identifiable.
+- 0 à 8 s : une timeline de montage chargée, l'horloge qui avance jusqu'à 23 h 40. Texte : « Dimanche soir. Encore une vidéo à sortir. »
+- 8 à 20 s : des vidéos toutes pareilles faites avec des modèles, puis une vidéo IA où le texte de l'app se déforme. Texte : « Générique. Ou faux. »
+- 20 à 35 s : des factures de freelance qui s'empilent semaine après semaine. Texte : « Ou hors budget. »
+- 35 à 60 s : un croquis, une capture et une phrase, puis la vraie interface qui s'anime en vertical. Texte : « Ton vrai produit qui bouge. »
+- 60 à 80 s : la même vidéo déclinée pour 3 réseaux. Texte : « Quelques minutes au lieu d'une soirée. »
+- 80 à 100 s : les 5 profils recherchés. Texte : « On cherche des gens pour le construire. »
+- 100 à 110 s : le logo et le lien de la vitrine.
+
+Pas de personne réelle reconnaissable, musique libre de droits.

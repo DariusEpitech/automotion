@@ -1,25 +1,24 @@
-# Observation obs04 (source publique)
+# obs04 : retour d'expérience sur un forum de fondateurs
 
-- **Date** : 2026-05-06 (date de publication)
-- **Forme** : observation de source publique (retour d'expérience d'un fondateur sur un forum de fondateurs indépendants, plus de 150 commentaires)
-- **Segment** : fondateur
-- **Profil anonymisé** : fondateur solo d'un SaaS de productivité
-- **Consentement** : sans objet, publication publique ; auteur non identifié ici, source gardée hors dépôt
+Date de publication : 06/05/2026
+Segment : fondateur
+Qui : fondateur solo d'un SaaS de productivité. Le post a plus de 150 commentaires.
+Source publique, auteur non nommé ici, lien gardé hors dépôt.
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
-- H4 : un prestataire coûte trop cher.
-- H5 : les fondateurs paieraient un abonnement pour ces vidéos.
+H4 : un prestataire coûte trop cher.
+H5 : les fondateurs paieraient un abonnement pour ces vidéos.
 
-## Ce que j'ai observé (faits)
+## Ce qu'il raconte
 
-- Il cite 1 000 à 5 000 $ pour une démo SaaS filmée par une agence, 5 000 à 20 000 $ pour une vidéo animée (chiffres qu'il avance, non vérifiés).
-- Filmer son vrai produit lui a pris 90 minutes pour une prise encore imparfaite (curseur, chargements, notifications, données réelles à flouter).
-- Il a fini par demander à un assistant IA de reconstruire son interface en HTML animé, puis il a filmé l'écran et monté dans CapCut. Il déclare 0 $ de plus que son abonnement IA.
-- Il admet peu de vues : il n'a pas réglé la distribution.
+D'après lui, une agence demande 1 000 à 5 000 $ pour filmer une démo de SaaS, et 5 000 à 20 000 $ pour une vidéo animée. Ce sont ses chiffres, je ne les ai pas vérifiés.
+Filmer son vrai produit lui a pris 90 minutes, pour une prise encore ratée : le curseur, les chargements, les notifications, les vraies données à flouter.
+Il a fini par demander à un assistant IA de recréer son interface en HTML animé, puis il a filmé l'écran et monté dans CapCut. Ça ne lui a rien coûté de plus que son abonnement IA.
+Il reconnaît que ses vidéos font peu de vues.
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- H4 : confirmée sur le prix des agences.
-- H5 : **contredite en partie**. Un fondateur à l'aise techniquement s'en sort seul avec un assistant IA généraliste. Automotion vise donc ceux qui ne savent pas ou ne veulent pas bricoler, et ceux qui veulent un rendu motion soigné chaque semaine.
-- Concurrence à ajouter au benchmark : « assistant IA + enregistrement d'écran + CapCut ».
+H4 confirmée pour les agences.
+H5 en partie contredite : un fondateur à l'aise avec la technique se débrouille seul avec un assistant IA. Automotion parle plutôt à ceux qui ne savent pas ou ne veulent pas bricoler, ou qui veulent une animation propre toutes les semaines.
+J'ajoute ce bricolage à la concurrence dans le cadrage.

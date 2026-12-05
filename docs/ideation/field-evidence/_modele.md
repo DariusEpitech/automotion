@@ -1,26 +1,26 @@
-# Entretien segment-nn
+# Entretien (segment, numéro)
 
-- **Date** : AAAA-MM-JJ
-- **Forme** : visio / téléphone / en personne / observation (durée : xx min)
-- **Segment** : fondateur / marketeur / freelance / createur
-- **Profil anonymisé** : ex. « fondatrice d'une app B2C, 3 personnes, publie sur Instagram »
-- **Consentement** : obtenu, y compris pour un contact par le jury (preuve hors dépôt) ✅
+Date :
+Forme et durée : visio, téléphone, en vrai ou observation, xx min
+Segment :
+Profil, sans rien d'identifiant (par ex. « fondatrice d'une app grand public, 3 personnes, publie sur Instagram ») :
+Accord obtenu, y compris pour un contact par le jury : oui (preuve gardée hors dépôt)
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
 - H1 :
 - H2 :
 
-## Ce que j'ai observé (faits)
+## Ce que la personne m'a raconté
 
-- Dernière vidéo produit publiée : quand, comment, combien de temps, combien d'argent
-- Outil ou personne utilisé :
+- Sa dernière vidéo produit : quand, comment, combien de temps, combien d'argent
+- Avec quel outil ou quelle personne :
 - Ce qui a coincé :
-- Ce qu'il·elle a déjà essayé pour contourner :
-- Phrase marquante (citation courte, anonyme) :
+- Ce qu'elle a essayé pour s'en sortir :
+- Une phrase à retenir (courte, anonyme) :
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- H1 : confirmée / infirmée / nuancée, parce que…
+- H1 :
 - H2 :
-- Nouvelle question à creuser :
+- Question à creuser ensuite :

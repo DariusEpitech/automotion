@@ -1,19 +1,17 @@
-# Fiche plateforme Innovation
+# Fiche pour innovation.epitech.eu
 
-## Nom
-Automotion
+Nom : Automotion
 
-## Description (≤ 1000 caractères)
-Une petite équipe qui vend une app, un SaaS ou une boutique en ligne doit publier des vidéos verticales chaque semaine sur TikTok, Reels et Shorts. Pour montrer son vrai produit en mouvement, elle paie en heures de montage ou en factures de freelance, ou se rabat sur des modèles génériques où son produit n'apparaît pas. Les générateurs de vidéo IA, eux, déforment ses écrans et ses textes.
+Description (896 caractères, limite 1000) :
 
-Avec Automotion, l'équipe fournit ce qu'elle a déjà (l'adresse de son site, des captures de son app, un croquis) et une intention en une phrase. Elle reçoit des vidéos verticales de 15 à 30 secondes où sa vraie interface s'anime avec le soin d'un motion designer, aux couleurs de sa marque, et elle les retouche en langage naturel.
+Les petites équipes qui vendent une app, un SaaS ou une boutique en ligne doivent publier des vidéos verticales presque chaque semaine sur TikTok, Reels et Shorts. Pour montrer leur produit en train de fonctionner, elles passent des heures sur CapCut, paient un monteur, ou prennent un modèle Canva où le produit n'apparaît presque pas. Les outils de vidéo IA déforment les écrans et les textes, donc ça ne règle rien.
 
-Nous cherchons des profils produit/UX, front « motion », back, IA et DevOps pour construire cet outil.
+Automotion part de ce que l'équipe a déjà : l'adresse du site, des captures de l'app ou un croquis, plus une phrase qui dit quoi montrer. L'outil sort une vidéo verticale de 15 à 30 secondes où la vraie interface s'anime, aux couleurs de la marque. L'équipe corrige ensuite en écrivant ce qu'elle veut changer.
 
-## Tags proposés
-#AI · #Video · #Web applications · #Marketing · #SaaS · #Design
-(choisir parmi les tags de la plateforme)
+On cherche des profils produit/UX, front orienté animation, back, IA et DevOps pour le construire en phase 2.
 
-## Liens
-- Vitrine : https://dariusepitech.github.io/automotion/
-- Teaser : assets/teaser.mp4 ou lien
+Vitrine : https://dariusepitech.github.io/automotion/
+
+Tags à choisir sur la plateforme : AI, Video, Web applications, Marketing, SaaS, Design.
+
+Logo et bannière : `assets/branding/logo.png` et `assets/branding/banner.png`.

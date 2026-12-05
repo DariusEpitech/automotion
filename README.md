@@ -1,14 +1,15 @@
 # Automotion
 
-Projet de fin d'études Epitech (MSc), phase 1 : idéation. Le sujet interdit tout code produit en T7.
+Projet de fin d'études Epitech (MSc), phase d'idéation (T7). Pas de code produit à ce stade, seulement le cadrage du projet.
 
-| Livrable | Emplacement |
-|---|---|
-| Preuves terrain | `docs/ideation/field-evidence/` |
-| Dossier de cadrage | `docs/ideation/framing.md` |
-| Étude de faisabilité | `docs/ideation/feasibility.md` |
-| Fiches de poste | `docs/recruitment/job-descriptions/` |
-| Identité visuelle | `assets/branding/logo.png`, `banner.png` |
-| Teaser (≤ 2 min, ≤ 300 Mo) | `assets/teaser.mp4` ou `assets/teaser.md` |
-| Pitch | `presentations/pitch-t7.pdf` |
-| Vitrine | `index.html` (GitHub Pages, racine) |
+Ce qu'il y a dans le dépôt :
+
+- `docs/ideation/framing.md` : le problème, les personas, la proposition de valeur et la concurrence
+- `docs/ideation/feasibility.md` : faisabilité technique, juridique et économique
+- `docs/ideation/field-evidence/` : les notes de terrain
+- `docs/recruitment/job-descriptions/` : les profils qu'on cherche pour la phase 2
+- `assets/branding/` : logo et bannière
+- `presentations/pitch-t7.pdf` : le support de soutenance
+- `index.html` : la vitrine, publiée avec GitHub Pages
+
+Le teaser arrive dans `assets/`.

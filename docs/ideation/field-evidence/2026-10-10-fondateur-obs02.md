@@ -1,24 +1,21 @@
-# Observation obs02 (source publique)
+# obs02 : article qui cite deux discussions d'un forum SaaS
 
-- **Date** : 2026-10-10 (date de l'article qui rapporte deux fils de discussion d'un forum SaaS)
-- **Forme** : observation de source publique (article de blog technique citant des fondateurs)
-- **Segment** : fondateur
-- **Profil anonymisé** : (a) fondateur d'une app de santé ; (b) équipe de startup qui demande un avis sur sa vidéo de lancement
-- **Consentement** : sans objet, publication publique ; auteurs non identifiés ici, source gardée hors dépôt
+Date de l'article : 10/10/2026
+Segment : fondateur
+Qui : (a) le fondateur d'une app de santé, (b) une équipe de startup qui demandait un avis sur sa vidéo de lancement.
+Source publique, auteurs non nommés ici, lien gardé hors dépôt. Je n'ai pas pu lire les discussions d'origine, seulement l'article.
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
-- H3 : les vidéos IA déforment ou inventent l'interface du produit.
-- H2 : l'interface est illisible dans les vidéos actuelles.
+H3 : les vidéos IA déforment ou inventent l'interface.
+H2 : dans les vidéos actuelles, on ne lit pas l'interface.
 
-## Ce que j'ai observé (faits)
+## Ce qu'ils racontent
 
-- (a) Le fondateur a essayé plusieurs outils de vidéo IA et a abandonné : ils ignorent à quoi ressemble son app. Citation : « generic junk because they have no idea what my actual app looks like ».
-- (a) Il a fini par coder une démo interactive à partir de ses vrais composants.
-- (b) Les spectateurs d'une vidéo de lancement l'ont trouvée trop rapide pour lire l'interface ; l'un d'eux n'a retenu que le nom du produit.
+(a) Il a essayé plusieurs outils de vidéo IA et a laissé tomber, parce qu'ils ne savent pas à quoi ressemble son app : « generic junk because they have no idea what my actual app looks like ». Il a fini par coder une démo interactive avec ses vrais composants.
+(b) Les gens qui ont vu la vidéo de lancement l'ont trouvée trop rapide pour lire l'interface. L'un d'eux n'a retenu que le nom du produit.
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- H3 : confirmée par un témoignage direct.
-- H2 : nuancée. Le rythme compte autant que l'outil : l'interface doit rester assez longtemps à l'écran.
-- Exigence : chaque écran reste affiché le temps qu'on le lise, avec sous-titres.
+H3 confirmée, par un témoignage direct.
+H2 nuancée : le rythme compte autant que l'outil. Il faut laisser chaque écran assez longtemps pour qu'on le lise, avec des sous-titres.

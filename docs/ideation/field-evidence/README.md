@@ -1,30 +1,23 @@
-# Preuves terrain
+# Notes de terrain
 
-Une fiche par entretien ou observation : `AAAA-MM-JJ-segment-nn.md` (copier `_modele.md`).
-Une fiche ne contient ni nom, ni marque, ni ville précise, ni capture d'écran d'un compte : personne ne doit pouvoir reconnaître la personne ou son entreprise.
-Je garde coordonnées et preuves de consentement **hors du dépôt**, dans un fichier personnel, sous le même identifiant `segment-nn`.
+Une fiche par entretien ou par observation, nommée `date-segment-numéro.md` (partir de `_modele.md`). Rien dans les fiches ne permet de reconnaître une personne ou son entreprise : pas de nom, pas de marque, pas de ville, pas de capture. Je garde les contacts et les accords de chaque personne en dehors du dépôt.
 
-## Segments interrogés
+Segments :
 
-| Code | Segment | Pourquoi |
-|---|---|---|
-| `fondateur` | Fondateur·rice d'une app, d'un SaaS ou d'une boutique en ligne (1 à 10 personnes) | Doit montrer son produit en vidéo verticale sans équipe marketing |
-| `marketeur` | Chargé·e de communication / marketing seul·e dans une PME | Produit des vidéos chaque semaine, budget serré |
-| `freelance` | Monteur·se ou motion designer indépendant·e | Connaît les prix, les délais et les demandes des clients |
-| `createur` | Créateur·rice de contenu qui fait des vidéos « tech / produit » | Utilise déjà les outils, sait ce qui marche en vertical |
+- `fondateur` : fondateur ou fondatrice d'une app, d'un SaaS ou d'une boutique en ligne, 1 à 10 personnes
+- `marketeur` : seul à la com' ou au marketing dans une PME
+- `freelance` : monteur ou motion designer indépendant
+- `createur` : créateur de contenu qui fait des vidéos sur des produits tech
 
-## Index
+Les fiches `obs` sont des observations faites sur des forums et des blogs de fondateurs, pas des entretiens. Elles m'ont servi à préparer les questions. Je garde les liens des sources hors du dépôt.
 
-Les fiches `obsNN` sont des **observations de sources publiques** (forums et blogs de fondateurs). Elles orientent les questions d'entretien sans remplacer les entretiens. Je garde les sources hors dépôt.
-
-| Fiche | Date | Segment | Hypothèse testée | Verdict |
+| Fiche | Date | Segment | Hypothèses | Ce qui en ressort |
 |---|---|---|---|---|
-| _entretiens : à remplir_ | | | | confirmée / infirmée / nuancée |
 | [obs01](2024-01-10-fondateur-obs01.md) | 2024-01-10 | fondateur | H1, H4 | H1 confirmée, H4 nuancée |
-| [obs02](2026-10-10-fondateur-obs02.md) | 2026-10-10 | fondateur | H3, H2 | H3 confirmée, H2 nuancée |
-| [obs03](2026-07-12-fondateur-obs03.md) | 2026-07-12 | fondateur | H1, H2 | confirmées |
-| [obs04](2026-05-06-fondateur-obs04.md) | 2026-05-06 | fondateur | H4, H5 | H4 confirmée, H5 contredite en partie |
+| [obs02](2026-10-10-fondateur-obs02.md) | 2026-10-10 | fondateur | H2, H3 | H3 confirmée, H2 nuancée |
+| [obs03](2026-07-12-fondateur-obs03.md) | 2026-07-12 | fondateur | H1, H2 | les deux confirmées |
+| [obs04](2026-05-06-fondateur-obs04.md) | 2026-05-06 | fondateur | H4, H5 | H4 confirmée, H5 en partie contredite |
 | [obs05](2026-04-01-fondateur-obs05.md) | 2026-04-01 | fondateur | hypothèse risquée | nuancée |
-| [obs06](2026-07-29-createur-obs06.md) | 2026-07-29 | createur | hypothèse risquée | contredite pour une IA laissée seule |
-| [obs07](2026-03-01-fondateur-obs07.md) | ~2026-03 | fondateur | H2, H5 | H2 confirmée, H5 nuancée |
-| [obs08](2026-10-10-fondateur-obs08.md) | 2026-10-10 | fondateur | H1, H5 | H1 confirmée, H5 contredite en l'état |
+| [obs06](2026-07-29-createur-obs06.md) | 2026-07-29 | createur | hypothèse risquée | contredite si l'IA travaille seule |
+| [obs07](2026-03-01-fondateur-obs07.md) | mars 2026 environ | fondateur | H2, H5 | H2 confirmée, H5 nuancée |
+| [obs08](2026-10-10-fondateur-obs08.md) | 2026-10-10 | fondateur | H1, H5 | H1 confirmée, H5 contredite pour l'instant |

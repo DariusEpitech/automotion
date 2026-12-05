@@ -1,25 +1,24 @@
-# Observation obs07 (source publique)
+# obs07 : discussion sur un forum de lancement de produits
 
-- **Date** : vers mars 2026 (fil de discussion daté « il y a 9 mois » le 05/12/2026, dernière réponse vers octobre 2026)
-- **Forme** : observation de source publique (fil d'un forum de lancement de produits, 6 réponses de fondateurs)
-- **Segment** : fondateur
-- **Profil anonymisé** : plusieurs fondateurs qui préparent ou viennent de faire un lancement
-- **Consentement** : sans objet, publication publique ; auteurs non identifiés ici, source gardée hors dépôt
+Date : vers mars 2026 (le fil était daté « il y a 9 mois » le 05/12/2026, dernière réponse vers octobre 2026)
+Segment : fondateur
+Qui : 6 fondateurs qui préparent ou viennent de faire un lancement.
+Source publique, auteurs non nommés ici, lien gardé hors dépôt.
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
-- H2 : les fondateurs veulent montrer leur vraie interface.
-- H5 : la vidéo produit est assez importante pour qu'on paie.
+H2 : les fondateurs veulent montrer leur vraie interface.
+H5 : la vidéo produit compte assez pour qu'on paie.
 
-## Ce que j'ai observé (faits)
+## Ce qu'ils racontent
 
-- Une équipe a publié des images fixes : aucun format vidéo ne lui convenait.
-- Plusieurs répondants veulent voir le produit en action ; l'un saute les lancements qui n'ont que des animations explicatives.
-- Plusieurs votent sans regarder la vidéo, puis la regardent avant de s'inscrire ou d'acheter.
-- Une équipe a refait sa vidéo à chaque changement de positionnement, en repartant de zéro.
+Une équipe a publié des images fixes, faute d'avoir trouvé un format vidéo qui lui allait.
+Plusieurs veulent voir le produit en action. L'un d'eux saute les lancements qui n'ont que des animations explicatives.
+Beaucoup votent sans regarder la vidéo, puis la regardent avant de s'inscrire ou d'acheter.
+Une équipe a dû refaire sa vidéo de zéro à chaque fois qu'elle changeait de positionnement.
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- H2 : confirmée (montrer le produit réel).
-- H5 : nuancée. La vidéo pèse sur l'inscription et l'achat, moins sur le vote.
-- Exigence : l'utilisateur doit pouvoir modifier texte, ordre et durée sans tout refaire.
+H2 confirmée.
+H5 nuancée : la vidéo compte au moment de s'inscrire ou d'acheter, moins pour le vote.
+Pour Automotion : il faut pouvoir changer le texte, l'ordre et la durée sans tout refaire.

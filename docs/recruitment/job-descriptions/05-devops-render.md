@@ -1,13 +1,7 @@
-# DevOps / infrastructure de rendu
+# DevOps, rendu vidéo
 
-**Mission** : tu fais tourner les rendus vidéo sans dépasser le budget par vidéo : conteneurs, navigateur sans interface, montée en charge, surveillance, sauvegardes.
+Tu fais tourner les rendus sans exploser le budget par vidéo : conteneurs, navigateur sans interface, montée en charge, supervision, sauvegardes.
 
-**Indispensable**
-- Docker et un déploiement réel (CI/CD)
-- Linux en ligne de commande
-- Notions de supervision (logs, alertes)
+Il faut connaître Docker et avoir déjà mis en place un déploiement (CI/CD), être à l'aise avec Linux en ligne de commande et avoir des bases en supervision (logs, alertes).
 
-**S'apprend sur le projet**
-- Rendu headless à grande échelle (GPU/CPU, files de rendu)
-- Optimisation du coût par vidéo
-- Sécurité des fichiers clients
+Le rendu à grande échelle sur CPU ou GPU, l'optimisation du coût par vidéo et la sécurité des fichiers clients, tu les apprendras avec nous.

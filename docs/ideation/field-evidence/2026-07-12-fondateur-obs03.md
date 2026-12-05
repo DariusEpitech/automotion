@@ -1,26 +1,23 @@
-# Observation obs03 (source publique)
+# obs03 : récit sur un blog de développeurs
 
-- **Date** : 2026-07-12 (date de publication)
-- **Forme** : observation de source publique (récit d'un fondateur solo sur un blog de développeurs)
-- **Segment** : fondateur
-- **Profil anonymisé** : fondateur solo qui construit un outil de vidéos de lancement, et qui les offre à d'autres fondateurs pour avoir leur avis
-- **Consentement** : sans objet, publication publique ; auteur non identifié ici, source gardée hors dépôt
-- **Biais** : l'auteur construit un outil proche du nôtre
+Date de publication : 12/07/2026
+Segment : fondateur
+Qui : un fondateur solo qui construit un outil de vidéos de lancement et en offre à d'autres fondateurs pour avoir leur avis. Attention, il fait un outil proche du nôtre, donc il n'est pas neutre.
+Source publique, auteur non nommé ici, lien gardé hors dépôt.
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
-- H1 : les fondateurs n'ont pas le temps de faire leurs vidéos.
-- H2 : une vidéo jolie mais générique ne suffit pas.
+H1 : les fondateurs n'ont pas le temps de faire leurs vidéos.
+H2 : une vidéo jolie mais générique ne suffit pas.
 
-## Ce que j'ai observé (faits)
+## Ce qu'il raconte
 
-- Il sait construire un produit et manque de temps pour le marketing (vidéo de lancement, GIF, posts).
-- Ses premières vidéos automatiques posaient du texte marketing sur un dégradé, sans le produit. Il les a jugées inutilisables.
-- Un fondateur à qui il a offert une vidéo l'a trouvée belle, et lui a reproché de ne pas montrer l'usage du produit (glisser-déposer, exports).
-- Il en conclut qu'il faut partir des vraies captures du produit ; une vidéo d'images fixes ne montre pas l'action.
+Il sait construire un produit, mais il n'a pas le temps pour le marketing (vidéo de lancement, GIF, posts).
+Ses premières vidéos automatiques mettaient du texte sur un dégradé, sans le produit. Il les a jetées.
+Un fondateur à qui il en a offert une l'a trouvée belle, mais lui a reproché de ne pas montrer comment on utilise le produit (glisser-déposer, exports).
+Sa conclusion : il faut partir des vraies captures, et des images fixes ne suffisent pas à montrer l'action.
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- H1 : confirmée (témoignage direct).
-- H2 : confirmée. Les fondateurs demandent à voir le produit bouger.
-- Exigence : animer l'interaction réelle (clic, glisser) en plus des captures.
+H1 et H2 confirmées.
+Pour Automotion : animer les vraies interactions (clic, glisser), pas juste faire défiler des captures.

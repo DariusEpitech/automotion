@@ -1,13 +1,7 @@
-# Ingénieur·e IA (LLM)
+# Ingénieur IA
 
-**Mission** : tu transformes une intention et des captures en plan de vidéo, puis en animation, avec des résultats fiables et vérifiables : prompts, outils, évaluation automatique de la qualité.
+Tu transformes la phrase du client et ses captures en plan de vidéo, puis en animation. Le but est d'avoir des résultats fiables et qu'on puisse vérifier : prompts, outils, et évaluation automatique de la qualité.
 
-**Indispensable**
-- Avoir intégré une API de LLM (appels d'outils, sorties structurées)
-- Python ou TypeScript
-- Esprit de mesure : construire un jeu de tests et suivre un score
+Tu as déjà intégré une API de LLM (appels d'outils, sorties structurées), tu codes en Python ou en TypeScript, et tu as l'habitude de mesurer : construire un jeu de tests, suivre un score.
 
-**S'apprend sur le projet**
-- Vision (lecture d'interfaces sur capture)
-- Évaluation de vidéos image par image
-- Maîtrise des coûts d'inférence
+Sur le projet, tu apprendras à faire lire des interfaces à un modèle de vision, à évaluer une vidéo image par image et à garder le coût des appels sous contrôle.

@@ -1,22 +1,21 @@
-# Observation obs05 (source publique)
+# obs05 : post-mortem publié dans une newsletter
 
-- **Date** : 2026-04-01 (date de publication)
-- **Forme** : observation de source publique (post-mortem d'un fondateur sur une newsletter)
-- **Segment** : fondateur (a construit un générateur automatique de démos vidéo)
-- **Profil anonymisé** : fondateur qui visait les avant-vente (sales engineers) qui refilment leurs démos à chaque version
-- **Consentement** : sans objet, publication publique ; auteur non identifié ici, source gardée hors dépôt
+Date de publication : 01/04/2026
+Segment : fondateur
+Qui : un fondateur qui a construit un générateur automatique de démos vidéo pour les avant-vente, qui refilment leurs démos à chaque nouvelle version.
+Source publique, auteur non nommé ici, lien gardé hors dépôt.
 
-## Ce que je supposais avant
+## Ce que je pensais avant
 
-- Hypothèse risquée : une vidéo générée automatiquement peut être produite vite et sans retouche.
+Hypothèse risquée : on peut produire une vidéo automatiquement, vite et sans retouche.
 
-## Ce que j'ai observé (faits)
+## Ce qu'il raconte
 
-- Son agent IA pilotait le navigateur en direct et réfléchissait 8 à 12 s par action : la vidéo saccadait, il l'a jugée inutilisable.
-- En deux passes (exploration puis rejeu), il produisait une vidéo en 3 à 8 minutes.
-- Pendant ce temps, les outils de démo interactive, qui copient l'interface en HTML, ont contourné ces problèmes.
+Son agent IA pilotait le navigateur en direct et mettait 8 à 12 s à réfléchir avant chaque action. La vidéo saccadait, inutilisable.
+En séparant en deux passes (explorer, puis rejouer), il sortait une vidéo en 3 à 8 minutes.
+Pendant ce temps, les outils de démo interactive, qui recopient l'interface en HTML, l'ont dépassé.
 
-## Ce que ça change
+## Ce que j'en retiens
 
-- Hypothèse risquée : nuancée. La latence et la concurrence des démos HTML l'ont freiné plus que le rendu.
-- Faisabilité : on évite de piloter le produit en direct et on part d'une reconstitution HTML de l'interface, rendue image par image.
+Hypothèse risquée nuancée : ce sont la lenteur et la concurrence qui l'ont freiné, plus que la qualité du rendu.
+Pour la faisabilité : ne pas piloter le produit en direct. Mieux vaut reconstruire l'interface en HTML et la rendre image par image.
