@@ -1,5 +1,7 @@
 # Développeur back
 
+Pourquoi ce rôle : la faisabilité décrit une chaîne en cinq étapes (import, animation, rendu, encodage, publication), plus le contrat de sous-traitance RGPD et la suppression rapide des fichiers importés.
+
 Tu construis la chaîne qui va de l'import au rendu puis à l'export : files d'attente, stockage des fichiers, comptes utilisateurs, facturation.
 
 Ce qu'on attend :

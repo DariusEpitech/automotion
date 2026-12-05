@@ -7,7 +7,7 @@ Source publique, autrice non nommée ici, lien gardé hors dépôt.
 
 ## Ce que je pensais avant
 
-Hypothèse risquée : un LLM qui écrit l'animation en code donne une vidéo publiable.
+H6 : un LLM qui écrit l'animation en code donne une vidéo publiable.
 
 ## Ce qu'elle raconte
 
@@ -17,5 +17,5 @@ Son explication : on vérifie vite les contraintes techniques, beaucoup moins la
 
 ## Ce que j'en retiens
 
-Hypothèse risquée contredite quand l'IA travaille seule. Un long prompt ne suffit pas, il faut des références, des gabarits et une vérification image par image.
+H6 contredite quand l'IA travaille seule. Un long prompt ne suffit pas, il faut des références, des gabarits et une vérification image par image.
 C'est ce travail d'encadrement qu'Automotion doit apporter. Brancher un LLM ne suffit pas.

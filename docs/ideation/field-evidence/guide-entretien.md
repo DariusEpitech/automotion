@@ -31,3 +31,4 @@ Garder sa réponse (un message écrit ou un mail) en dehors du dépôt.
 - H3 : Les vidéos IA (Veo, Sora, etc.) déforment l'interface et le texte du produit ; ces équipes ne peuvent pas les publier telles quelles.
 - H4 : Un freelance en motion design coûte trop cher pour un rythme hebdomadaire.
 - H5 : Ils paieraient un abonnement mensuel pour un flux régulier de vidéos fidèles à leur produit.
+- H6 : L'utilisateur trouve la vidéo publiable en 3 essais au maximum. Les fiches obs05 et obs06 la formulaient avant ce seuil (« vidéo publiable sans retouche »).

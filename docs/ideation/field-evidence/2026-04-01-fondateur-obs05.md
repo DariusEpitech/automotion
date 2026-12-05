@@ -7,7 +7,7 @@ Source publique, auteur non nommé ici, lien gardé hors dépôt.
 
 ## Ce que je pensais avant
 
-Hypothèse risquée : on peut produire une vidéo automatiquement, vite et sans retouche.
+H6 : on peut produire une vidéo automatiquement, vite et sans retouche.
 
 ## Ce qu'il raconte
 
@@ -17,5 +17,5 @@ Pendant ce temps, les outils de démo interactive, qui recopient l'interface en 
 
 ## Ce que j'en retiens
 
-Hypothèse risquée nuancée : ce sont la lenteur et la concurrence qui l'ont freiné, plus que la qualité du rendu.
+H6 nuancée : ce sont la lenteur et la concurrence qui l'ont freiné, plus que la qualité du rendu.
 Pour la faisabilité : ne pas piloter le produit en direct. Mieux vaut reconstruire l'interface en HTML et la rendre image par image.

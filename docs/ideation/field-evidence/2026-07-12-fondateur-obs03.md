@@ -20,4 +20,4 @@ Sa conclusion : il faut partir des vraies captures, et des images fixes ne suffi
 ## Ce que j'en retiens
 
 H1 et H2 confirmées.
-Pour Automotion : animer les vraies interactions (clic, glisser), pas juste faire défiler des captures.
+Pour Automotion : animer les vraies interactions (clic, glisser) ; faire défiler des captures ne suffit pas.

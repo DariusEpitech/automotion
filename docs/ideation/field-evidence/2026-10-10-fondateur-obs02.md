@@ -12,10 +12,10 @@ H2 : dans les vidéos actuelles, on ne lit pas l'interface.
 
 ## Ce qu'ils racontent
 
-(a) Il a essayé plusieurs outils de vidéo IA et a laissé tomber, parce qu'ils ne savent pas à quoi ressemble son app : « generic junk because they have no idea what my actual app looks like ». Il a fini par coder une démo interactive avec ses vrais composants.
+(a) Il a essayé plusieurs outils de vidéo IA et a laissé tomber, parce qu'ils ne savent pas à quoi ressemble son app. Il a fini par coder une démo interactive avec ses vrais composants.
 (b) Les gens qui ont vu la vidéo de lancement l'ont trouvée trop rapide pour lire l'interface. L'un d'eux n'a retenu que le nom du produit.
 
 ## Ce que j'en retiens
 
-H3 confirmée, par un témoignage direct.
+H3 confirmée, par un témoignage rapporté.
 H2 nuancée : le rythme compte autant que l'outil. Il faut laisser chaque écran assez longtemps pour qu'on le lise, avec des sous-titres.
